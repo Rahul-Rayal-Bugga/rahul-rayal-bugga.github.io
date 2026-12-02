@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rahul Rayal Bugga</title>
+<meta name="description" content="Rahul Rayal Bugga, Mechanical Design and Manufacturing Engineer. M.S. Aerospace Systems Engineering, Wright State University. SOLIDWORKS Certified Professional (CSWP). CAD, FEA, material selection, DFM and engineering validation.">
+<meta name="keywords" content="mechanical design engineer, manufacturing engineer, product development, SOLIDWORKS CSWP, FEA, CFD, GD&T, material selection, eVTOL, Rahul Rayal Bugga">
+<meta property="og:title" content="Rahul Rayal Bugga | Mechanical Design & Manufacturing Engineer">
+<meta property="og:description" content="Mechanical design, CAD, structural analysis, material selection and engineering validation. 36% eVTOL structural mass reduction through material trade studies and FEA.">
+<meta property="og:type" content="profile">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Rahul Rayal Bugga","jobTitle":"Mechanical Design & Manufacturing Engineer","email":"mailto:rahulroyal6299@gmail.com","sameAs":["https://www.linkedin.com/in/rahul-rayal-bugga"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Wright State University"},{"@type":"CollegeOrUniversity","name":"Bharath Institute of Science and Technology"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  cinematic, precise, premium aerospace-technology house; quiet copy, big pictures
+   IDEA   a product launch site for an engineer: each project is unveiled like a vehicle, lit on a dark stage
+   PICTURE hero: a hybrid lift-plus-cruise eVTOL hovering over a lit technical grid; case studies get FEA, CFD and blueprint plates drawn in code
+   COLOUR night navy stage, blue key light, brushed silver, blueprint blue; data colours only inside plots
+   TYPE   Archivo expanded 800 for display, Inter for text
+   LAYOUT full-screen hero, then alternating full-bleed bands: blueprint, metal, navy light; cases split 7/5 and flip */
+:root{color-scheme:dark;--bg:#050a15;--navy:#081330;--bp:#0b2452;--ink:#f1f4f9;--mute:#a5b1c5;--dim:#7d8aa1;--silver:#d3dae5;--line:rgba(160,190,240,.16);--line2:rgba(190,210,250,.28);--blue:#3d7bff;--ice:#9cc4ff;--cyan:#4fd1ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;background:var(--bg)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--ice)}
+h1,h2,h3,h4{font-family:Archivo,Inter,sans-serif;margin:0;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,56px);font-weight:800;font-stretch:112%}
+h3{font-size:clamp(26px,3vw,40px);font-weight:800;font-stretch:110%}
+h4{font-size:15px;font-weight:700;color:var(--silver);letter-spacing:0;margin:22px 0 8px}
+p{margin:0 0 12px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{position:relative;padding:clamp(64px,9vw,140px) max(5vw,16px);overflow:hidden}
+.lede{color:var(--mute);font-size:clamp(16px,1.4vw,18.5px);max-width:62ch}
+.mute{color:var(--mute)}
+/* section treatments */
+.navy{background:radial-gradient(1100px 600px at 85% 0%,rgba(61,123,255,.22),transparent 60%),radial-gradient(800px 500px at 0% 100%,rgba(79,209,255,.08),transparent 60%),linear-gradient(180deg,#071027,#050a16)}
+.bp{background-color:var(--bp);background-image:radial-gradient(900px 500px at 70% 30%,rgba(120,170,255,.18),transparent 70%),linear-gradient(rgba(170,200,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(170,200,255,.07) 1px,transparent 1px),linear-gradient(rgba(170,200,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(170,200,255,.12) 1px,transparent 1px);background-size:auto,24px 24px,24px 24px,120px 120px,120px 120px}
+.metal{background:repeating-linear-gradient(90deg,rgba(255,255,255,.018) 0 1px,transparent 1px 3px),radial-gradient(1200px 400px at 50% 0%,rgba(210,225,255,.10),transparent 70%),linear-gradient(180deg,#141b26,#0a0f18)}
+.metal::before,.navy::before,.bp::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(210,225,255,.35),transparent)}
+/* nav */
+.nav{position:fixed;inset:0 0 auto 0;z-index:40;transition:background .35s,border-color .35s;border-bottom:1px solid transparent}
+.nav.solid{background:rgba(5,10,21,.78);backdrop-filter:blur(14px) saturate(1.3);border-color:var(--line)}
+.bar{display:flex;align-items:center;gap:18px;padding:14px max(5vw,16px);max-width:1340px;margin:0 auto}
+.brand{font:800 17px Archivo,sans-serif;font-stretch:115%;color:var(--ink);text-decoration:none;white-space:nowrap}
+.nav nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.nav nav a{flex:none;color:var(--mute);text-decoration:none;font-size:14px;padding:10px 11px;border-radius:999px;white-space:nowrap;transition:color .2s,background .2s}
+.nav nav a:hover,.nav nav a.on{color:var(--ink);background:rgba(160,190,240,.12)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font:600 15px Inter,sans-serif;text-decoration:none;border:1px solid var(--line2);color:var(--ink);background:rgba(15,25,48,.55);backdrop-filter:blur(8px);cursor:pointer;white-space:nowrap;transition:transform .25s,border-color .25s,background .25s}
+.btn:hover{border-color:var(--silver);transform:translateY(-2px)}
+.btn.pri{background:linear-gradient(180deg,#ffffff,#c4cedc);color:#06101f;border-color:#fff;box-shadow:0 0 0 1px rgba(255,255,255,.3),0 10px 40px -10px rgba(120,170,255,.6)}
+.btn.sm{min-height:42px;padding:0 18px;font-size:14px}
+.btn .ar{transition:transform .25s}.btn:hover .ar{transform:translateX(4px)}
+:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+.illus{position:absolute;z-index:3;font-size:12.5px;color:var(--silver);background:rgba(5,10,21,.66);border:1px solid var(--line2);padding:4px 10px;border-radius:999px;backdrop-filter:blur(6px);pointer-events:none}
+/* hero */
+.hero{position:relative;min-height:max(100svh,700px);overflow:hidden;display:grid;align-items:end;background:#040814;isolation:isolate}
+.h-bg{position:absolute;inset:0;background:radial-gradient(60% 55% at 70% 38%,rgba(61,123,255,.38),transparent 70%),radial-gradient(40% 30% at 72% 30%,rgba(190,215,255,.22),transparent 70%),radial-gradient(90% 60% at 50% 110%,rgba(30,70,170,.45),transparent 70%),linear-gradient(180deg,#030713 0%,#071433 55%,#040915 100%)}
+.h-grid{position:absolute;left:-50%;right:-50%;bottom:0;height:70%;transform:perspective(600px) rotateX(58deg);transform-origin:50% 100%;background-image:linear-gradient(rgba(130,175,255,.55) 1px,transparent 1px),linear-gradient(90deg,rgba(130,175,255,.55) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:linear-gradient(to top,#000 25%,transparent 95%);mask-image:linear-gradient(to top,#000 25%,transparent 95%)}
+.h-sweep{position:absolute;inset:-20% -40%;background:linear-gradient(105deg,transparent 42%,rgba(170,205,255,.10) 50%,transparent 58%);transform:translateX(-60%)}
+.h-craft{position:absolute;right:-9vw;top:3vh;width:min(64vw,1060px);aspect-ratio:12/7;z-index:1}
+.h-craft .float{position:absolute;inset:0}
+.h-craft svg{width:100%;height:100%;display:block;overflow:visible}
+.h-craft .shadow{position:absolute;left:14%;right:10%;bottom:2%;height:20%;background:radial-gradient(closest-side,rgba(0,0,0,.7),transparent);transform:rotate(-8deg)}
+.h-shade{position:absolute;inset:0;z-index:2;background:linear-gradient(90deg,rgba(3,7,19,.92) 0%,rgba(3,7,19,.6) 38%,rgba(3,7,19,0) 66%),linear-gradient(0deg,rgba(3,7,19,.95) 0%,rgba(3,7,19,0) 40%)}
+.h-text{position:relative;z-index:3;padding:0 max(5vw,16px) 0;max-width:1340px;width:100%;margin:0 auto}
+.h-name{font-size:clamp(48px,8.4vw,128px);font-weight:900;font-stretch:118%;line-height:.92;letter-spacing:-.035em}
+.h-name span{display:block}
+.h-name .l2{background:linear-gradient(180deg,#fff 20%,#9fb4d6 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.h-pos{margin:22px 0 0;font-size:clamp(15px,1.5vw,19px);color:var(--silver);font-weight:500}
+.h-pos b{color:var(--ice);font-weight:500;padding:0 .35em}
+.h-sub{margin:14px 0 30px;color:var(--mute);max-width:52ch;font-size:clamp(15px,1.3vw,17px)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.h-metrics{position:relative;z-index:3;max-width:1340px;width:100%;margin:clamp(40px,6vh,72px) auto 0;padding:0 max(5vw,16px) clamp(24px,4vh,40px)}
+.h-metrics .row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line2)}
+.h-metrics .m{padding:18px 18px 0 0}
+.h-metrics b{display:block;font:800 clamp(26px,3vw,40px) Archivo,sans-serif;font-stretch:112%;white-space:nowrap}
+.h-metrics span{font-size:13.5px;color:var(--mute)}
+.hero .illus{right:max(5vw,16px);top:88px}
+@media(prefers-reduced-motion:no-preference){
+ .h-grid{animation:grid 3.2s linear infinite}
+ .h-sweep{animation:sweep 9s ease-in-out 1s infinite}
+ .h-craft .float{animation:float 7s ease-in-out infinite}
+ .spin{animation:spin .42s linear infinite;transform-box:fill-box;transform-origin:center}
+ .spin.r{animation-direction:reverse;animation-duration:.5s}
+ .rise{opacity:0;transform:translateY(36px);animation:rise 1.1s cubic-bezier(.2,.7,.1,1) forwards;animation-delay:var(--d,0s)}
+ .js .reveal{opacity:0;transform:translateY(50px);transition:opacity 1s cubic-bezier(.2,.7,.1,1),transform 1s cubic-bezier(.2,.7,.1,1)}
+ .js .reveal.in{opacity:1;transform:none}
+ .js .unveil .vis{clip-path:inset(100% 0 0 0);transform:scale(1.08);transition:clip-path 1.4s cubic-bezier(.7,0,.2,1),transform 1.8s cubic-bezier(.2,.7,.1,1)}
+ .js .unveil.in .vis{clip-path:inset(0 0 0 0);transform:none}
+ .blink{animation:blink 1.6s steps(1) infinite}}
+@keyframes grid{to{background-position:0 64px,0 0}}
+@keyframes sweep{0%{transform:translateX(-60%)}55%,100%{transform:translateX(60%)}}
+@keyframes float{50%{transform:translateY(-14px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes rise{to{opacity:1;transform:none}}
+@keyframes blink{50%{opacity:.15}}
+/* about */
+.ab{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(32px,6vw,96px);align-items:start}
+.ab h2{margin-bottom:22px}
+.loop{display:grid;gap:0;border-top:1px solid var(--line2)}
+.loop div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line2)}
+.loop svg{width:36px;height:36px;stroke:var(--ice);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.loop b{display:block;font:700 17px Archivo,sans-serif;font-stretch:108%}
+.loop span{color:var(--mute);font-size:14.5px}
+.edu{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.pill{border:1px solid var(--line2);border-radius:999px;padding:8px 14px;font-size:13.5px;color:var(--silver);background:rgba(5,15,40,.4)}
+/* expertise */
+.xp-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end;margin-bottom:clamp(32px,5vw,56px)}
+.xp{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--line2)}
+.xp>div{padding:24px 22px 8px 0;border-right:1px solid var(--line);margin-right:22px}
+.xp>div:last-child{border-right:0;margin-right:0}
+.xp h4{margin:14px 0 14px;font-size:16px;color:var(--ink);font-stretch:108%}
+.xp ul{list-style:none;margin:0;padding:0;display:grid;gap:7px;color:var(--mute);font-size:14.5px}
+.xp svg{width:30px;height:30px;stroke:var(--silver);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+/* cases */
+.p-intro{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 40px}
+.case{position:relative;padding:clamp(56px,8vw,120px) max(5vw,16px);overflow:hidden}
+.case-in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,80px);align-items:center}
+.case.flip .case-in{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}
+.case-in>.case-vis,.case-in>div>.case-vis{max-width:540px;width:100%;justify-self:center}
+.case-vis .vis{aspect-ratio:4/3}
+.seg.seg3{grid-template-columns:1fr 1fr 1fr}.seg3 button{white-space:nowrap;font-size:13.5px}
+.feat-stage{max-width:1180px!important}
+.evstage{aspect-ratio:1560/670!important}
+.mline{z-index:2}
+.case.flip .case-vis{order:2}
+.case-vis{position:relative;border-radius:22px;overflow:hidden;background:#030816;box-shadow:0 40px 100px -40px rgba(30,80,200,.55),0 0 0 1px var(--line2);transition:transform .5s cubic-bezier(.2,.7,.1,1);transform:perspective(1200px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.vis{position:relative;aspect-ratio:16/11;width:100%}
+.vis canvas,.vis>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.case-vis .illus{left:14px;bottom:14px}
+.case-vis .tagr{position:absolute;right:14px;top:14px;z-index:3;font-size:12.5px;color:var(--ink);background:rgba(5,10,21,.66);border:1px solid var(--line2);padding:4px 10px;border-radius:999px}
+.cx{font-size:14px;color:var(--ice);font-weight:500}
+.case h3{margin:10px 0 14px}
+.case .sum{color:var(--mute);font-size:16.5px}
+.case ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px}
+.case li{margin:5px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:13px;padding:5px 11px;border-radius:999px;background:rgba(160,190,240,.08);color:var(--silver);border:1px solid var(--line)}
+.kf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:24px 0 26px;border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+.kf div{padding:14px 12px 14px 0}
+.kf b{display:block;font:800 clamp(20px,2vw,28px)/1.1 Archivo,sans-serif;font-stretch:108%}
+.kf span{font-size:13px;color:var(--mute)}
+/* eVTOL feature case */
+.feat{padding:clamp(64px,9vw,140px) max(5vw,16px)}
+.feat-top{max-width:1340px;margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);align-items:end}
+.big36{font:900 clamp(96px,15vw,220px)/.82 Archivo,sans-serif;font-stretch:120%;letter-spacing:-.05em;background:linear-gradient(180deg,#fff 30%,#6f8fc7);-webkit-background-clip:text;background-clip:text;color:transparent}
+.big36+p{margin:12px 0 0;font-size:17px;color:var(--silver);max-width:30ch}
+.feat-stage{max-width:1340px;margin:clamp(32px,5vw,56px) auto 0;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:20px;align-items:center}
+.feat-stage .case-vis .vis{aspect-ratio:16/10}
+.panel{border:1px solid var(--line2);border-radius:22px;background:rgba(6,14,34,.6);backdrop-filter:blur(10px);padding:24px;display:flex;flex-direction:column;gap:16px}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:rgba(160,190,240,.08);border:1px solid var(--line);border-radius:999px;padding:4px}
+.seg button{min-height:42px;border:0;border-radius:999px;background:none;color:var(--mute);font:600 14px Inter,sans-serif;cursor:pointer}
+.seg button[aria-pressed=true]{background:#fff;color:#06101f}
+.massv{font:800 clamp(40px,4vw,56px)/1 Archivo,sans-serif;font-stretch:112%;font-variant-numeric:tabular-nums}
+.mtrack{position:relative;height:14px;border-radius:999px;background:rgba(160,190,240,.12)}
+.mfill{position:absolute;inset:0 auto 0 0;border-radius:999px;background:linear-gradient(90deg,#4fd1ff,#ffffff);transition:width 1s cubic-bezier(.2,.7,.1,1)}
+.mfill.base{background:linear-gradient(90deg,#6b7891,#b5bfcf)}
+.mline{position:absolute;top:-8px;bottom:-8px;border-left:2px dashed #ffd27a}
+.leg{display:grid;gap:8px;font-size:13.5px;color:var(--mute)}
+.leg i{display:inline-block;width:22px;height:10px;border-radius:3px;margin-right:8px;vertical-align:middle}
+.feat-body{max-width:1340px;margin:clamp(32px,5vw,56px) auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.also{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);align-items:center;max-width:1340px;margin:0 auto}
+/* experience */
+.ex{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,5vw,80px)}
+.ex .sticky{position:sticky;top:110px;align-self:start}
+.tl{position:relative;display:grid;gap:0}
+.job{position:relative;padding:0 0 40px 40px;border-left:1px solid var(--line2)}
+.job:last-child{padding-bottom:0}
+.job::before{content:"";position:absolute;left:-7px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:2px solid var(--ice);box-shadow:0 0 18px rgba(79,160,255,.8)}
+.jh{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 20px;align-items:baseline}
+.jh h3{font-size:clamp(20px,2vw,26px)}
+.when{color:var(--dim);font-size:14px;white-space:nowrap}
+.org{color:var(--ice);margin:6px 0 10px;font-size:15px}
+.job ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px}
+.job li{margin:5px 0}
+/* education, certs, publication */
+.ed{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.list .r{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.list .r .d{color:var(--dim);font-size:14px;white-space:nowrap}
+.list .r b{display:block;font-weight:600}
+.pub{position:relative;max-width:1340px;margin:clamp(48px,7vw,96px) auto 0;border-radius:26px;overflow:hidden;border:1px solid var(--line2);background:radial-gradient(800px 400px at 100% 0%,rgba(61,123,255,.3),transparent 70%),linear-gradient(135deg,#0b1a3d,#060d20);padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:28px;align-items:end}
+.pub h3{font-size:clamp(24px,3vw,40px);margin:14px 0 14px}
+.pub .seal{justify-self:end;width:min(100%,220px);aspect-ratio:1;opacity:.9}
+/* contact */
+.contact{background:radial-gradient(900px 500px at 50% 0%,rgba(61,123,255,.35),transparent 70%),linear-gradient(180deg,#071433,#040914)}
+.c-head{max-width:900px}
+.c-head h2{font-size:clamp(34px,5vw,68px)}
+.cg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);margin-top:clamp(36px,5vw,56px)}
+.ci{display:grid;gap:0;border-top:1px solid var(--line2);align-content:start}
+.ci div{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:18px 0;border-bottom:1px solid var(--line2)}
+.ci small{display:block;color:var(--dim);font-size:13px}
+form{display:grid;gap:14px;padding:clamp(20px,3vw,32px);border:1px solid var(--line2);border-radius:22px;background:rgba(5,12,30,.55);backdrop-filter:blur(10px)}
+.f2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:grid;gap:6px;font-size:14px;color:var(--silver)}
+input,textarea{font:16px Inter,sans-serif;color:var(--ink);background:rgba(3,8,20,.8);border:1px solid var(--line2);border-radius:12px;padding:13px 14px;width:100%}
+textarea{min-height:140px;resize:vertical}
+input:focus,textarea:focus{border-color:var(--ice);outline:none}
+.out{display:none;gap:10px;border:1px solid var(--line2);border-radius:14px;padding:14px;background:rgba(3,8,20,.8)}
+.out.on{display:grid}
+footer{border-top:1px solid var(--line);padding:30px max(5vw,16px);color:var(--dim);font-size:14px;background:#03060f}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;max-width:1340px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#0d1a36;border:1px solid var(--line2);padding:10px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:60}
+.toast.on{opacity:1}
+/* project page */
+#proj{display:none}
+body.pv #home{display:none}
+body.pv #proj{display:block}
+.pbanner{position:relative;min-height:min(78svh,760px);display:grid;align-items:end;overflow:hidden;background:#030816}
+.pbanner .vis{position:absolute;inset:0;aspect-ratio:auto}
+.pbanner .shade{position:absolute;inset:0;z-index:2;background:linear-gradient(0deg,rgba(3,7,19,.96) 5%,rgba(3,7,19,.35) 55%,rgba(3,7,19,.55) 100%)}
+.pbanner .in{position:relative;z-index:3;max-width:1340px;width:100%;margin:0 auto;padding:120px max(5vw,16px) clamp(32px,5vw,56px)}
+.pbanner h1{font-size:clamp(34px,5.4vw,76px);font-weight:900;font-stretch:115%;max-width:18ch;letter-spacing:-.03em}
+.pbanner .illus{right:max(5vw,16px);top:84px}
+.pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));border-top:1px solid var(--line2);margin-top:28px}
+.pk div{padding:18px 16px 0 0}
+.pk b{display:block;font:800 clamp(26px,2.8vw,38px) Archivo,sans-serif;font-stretch:112%;white-space:nowrap}
+.pk span{font-size:14px;color:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,72px)}
+.sec{margin-top:clamp(48px,6vw,88px)}
+.sec>h2{font-size:clamp(26px,3vw,40px);margin-bottom:10px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:22px}
+.step{position:relative;padding:22px;border-radius:18px;border:1px solid var(--line2);background:linear-gradient(180deg,rgba(20,40,90,.45),rgba(6,12,28,.6))}
+.step i{font-style:normal;font-size:13px;color:var(--ice)}
+.step h3{font-size:19px;margin:8px 0}
+.step p{color:var(--mute);font-size:14.5px;margin:0}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin-top:22px}
+.ph-img{aspect-ratio:4/3;border:1.5px dashed var(--line2);border-radius:18px;display:grid;place-content:center;text-align:center;padding:16px;background:repeating-linear-gradient(45deg,rgba(10,20,45,.8) 0 12px,rgba(14,26,56,.8) 12px 24px);color:var(--mute);font-size:14px}
+.ph-img b{color:var(--ink);font-size:13.5px;display:block;margin-bottom:6px}
+figure{margin:0}
+figure img{border-radius:18px;border:1px solid var(--line2)}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.bars{display:grid;gap:14px;margin-top:18px}
+.brow{display:grid;grid-template-columns:minmax(130px,210px) minmax(0,1fr) auto;gap:14px;align-items:center;font-size:14.5px}
+.track{position:relative;height:28px;border-radius:8px;background:rgba(160,190,240,.08);border:1px solid var(--line)}
+.fill{height:100%;border-radius:7px;background:linear-gradient(90deg,#55637c,#8794ab)}
+.fill.win{background:linear-gradient(90deg,#4fd1ff,#fff)}
+.fill.mid{background:linear-gradient(90deg,#5d7bb0,#9fb4d6)}
+.brow .v{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600}
+.tbl{overflow-x:auto;margin-top:18px;border:1px solid var(--line2);border-radius:16px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--silver);font-weight:600;background:rgba(20,40,90,.35)}
+tr:last-child td{border-bottom:0}
+td{color:var(--mute)}td:first-child{color:var(--ink)}
+.pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:clamp(48px,6vw,80px);padding-top:24px;border-top:1px solid var(--line2)}
+/* real figures */
+.plate{display:block;width:100%;background:#fff;border-radius:16px;padding:10px;border:0;cursor:zoom-in;box-shadow:0 30px 80px -40px rgba(30,80,200,.7),0 0 0 1px rgba(255,255,255,.15);transition:transform .35s cubic-bezier(.2,.7,.1,1),box-shadow .35s}
+.plate:hover{transform:translateY(-4px);box-shadow:0 40px 90px -36px rgba(61,123,255,.9),0 0 0 1px rgba(255,255,255,.4)}
+.plate img{width:100%;height:auto;border-radius:8px;display:block}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px;margin-top:22px}
+.gal figure{margin:0}
+.gal figcaption{margin-top:10px;font-size:14px;color:var(--silver)}
+.gal figcaption small{display:block;color:var(--dim);font-size:12.5px;margin-top:2px}
+.gal.lead>figure:first-child{grid-column:1/-1}
+.gal.lead>figure:first-child .plate img{max-height:460px;object-fit:contain}
+.wb{position:absolute;inset:0;background:radial-gradient(60% 70% at 75% 35%,rgba(61,123,255,.35),transparent 70%),linear-gradient(180deg,#071433,#040914)}
+.wb .plate{position:absolute;right:max(5vw,16px);top:96px;width:min(40vw,560px);cursor:default;pointer-events:none}
+@media(max-width:900px){.wb .plate{opacity:.25;width:70vw}}
+@media(min-width:901px){.pbanner.w .in>h1{font-size:clamp(34px,4vw,60px);max-width:min(50vw,640px)}.pbanner.w .in>p.lede{max-width:min(48vw,600px)}.pbanner.w .shade{background:linear-gradient(0deg,rgba(3,7,19,.9) 0%,rgba(3,7,19,0) 35%)}}
+.illus.real{border-color:rgba(120,230,170,.5);color:#c9f5dc}
+.illus.real::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#5be39b;margin-right:7px;vertical-align:1px}
+.mosaic{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:10px;padding:12px;background:radial-gradient(80% 80% at 50% 50%,rgba(61,123,255,.25),transparent),#06102a}
+.mosaic div{background:#fff;border-radius:12px;overflow:hidden;display:grid;place-items:center;padding:6px}
+.mosaic img{max-width:100%;max-height:100%;object-fit:contain}
+.cmp{position:absolute;inset:0;background:#fff;user-select:none;touch-action:pan-y;cursor:ew-resize;--p:50%}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.cmp .top{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.cmp .hnd{position:absolute;top:0;bottom:0;left:var(--p);width:2px;background:#0b1a3d;transform:translateX(-1px)}
+.cmp .hnd::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:#0b1a3d;color:#fff;display:grid;place-items:center;font-size:18px;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cmp .lab{position:absolute;top:12px;padding:5px 10px;border-radius:999px;background:#0b1a3d;color:#fff;font-size:12.5px;z-index:2;pointer-events:none}
+.cmp .lab.l{left:12px}.cmp .lab.r{right:12px}
+.wfeat .vis{aspect-ratio:1100/934}
+.acc{display:grid;gap:16px}
+.acc .a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:baseline}
+.acc .a b{font:800 clamp(24px,2.4vw,32px) Archivo,sans-serif;font-stretch:110%;white-space:nowrap;color:#c9f5dc}
+.acc .a span{color:var(--mute);font-size:14px}
+.acc .a i{grid-column:1/-1;height:6px;border-radius:999px;background:rgba(160,190,240,.12);position:relative;overflow:hidden;font-style:normal}
+.acc .a i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--w);background:linear-gradient(90deg,#5be39b,#c9f5dc);border-radius:999px}
+.vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.vs div{border:1px solid var(--line2);border-radius:14px;padding:14px}
+.vs b{display:block;font:800 26px Archivo,sans-serif;font-stretch:110%}
+.vs span{font-size:13px;color:var(--mute)}
+.team{display:inline-flex;gap:8px;align-items:center;font-size:13.5px;color:var(--silver);border:1px solid var(--line2);border-radius:999px;padding:6px 12px;margin-top:14px}
+.study{padding-top:clamp(40px,5vw,64px);margin-top:clamp(40px,5vw,64px);border-top:1px solid var(--line2)}
+.study .hd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;align-items:baseline}
+.study h3{font-size:clamp(22px,2.6vw,32px)}
+.study .rk{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border-top:1px solid var(--line2);margin:22px 0 6px}
+.study .rk div{padding:14px 12px 0 0}
+.study .rk b{display:block;font:800 clamp(20px,2vw,26px)/1.15 Archivo,sans-serif;font-stretch:108%}
+.study .rk span{font-size:13.5px;color:var(--mute)}
+.note{font-size:14px;color:var(--mute);border-left:2px solid #ffd27a;padding-left:12px;margin-top:14px}
+.jump{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-top:22px}
+.jump a{flex:none;font-size:13.5px;color:var(--silver);text-decoration:none;border:1px solid var(--line2);border-radius:999px;padding:8px 14px}
+.jump a:hover{border-color:var(--silver)}
+#lb{position:fixed;inset:0;z-index:80;background:rgba(2,5,12,.94);display:none;grid-template-rows:auto minmax(0,1fr) auto;padding:16px max(3vw,12px)}
+#lb.on{display:grid}
+#lb .tb{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--silver);font-size:14px}
+#lb .st{display:grid;place-items:center;min-height:0;padding:12px 0}
+#lb .st img{max-width:100%;max-height:100%;background:#fff;border-radius:10px;padding:8px;object-fit:contain}
+#lb .cap{color:var(--ink);font-size:15px;text-align:center}
+#lb .cap small{display:block;color:var(--dim)}
+#lb .nv{display:flex;justify-content:center;gap:10px;margin-top:10px}
+/* responsive */
+@media(max-width:1000px){.xp{grid-template-columns:repeat(3,minmax(0,1fr))}.xp>div:nth-child(3){border-right:0;margin-right:0}.feat-body{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.case-in,.feat-top,.feat-stage,.ab,.ex,.ed,.cg,.two,.also,.pub,.xp-head{grid-template-columns:minmax(0,1fr)}.case.flip .case-vis{order:0}.case.flip .case-in{grid-template-columns:minmax(0,1fr)}.ex .sticky{position:static}.h-craft{width:120vw;right:-30vw;top:12vh;opacity:.85}.pub .seal{display:none}}
+@media(max-width:600px){.nav nav{display:none}.h-metrics .row{grid-template-columns:repeat(2,minmax(0,1fr))}.xp{grid-template-columns:minmax(0,1fr)}.xp>div{border-right:0;margin-right:0;border-bottom:1px solid var(--line)}.kf{grid-template-columns:repeat(3,minmax(0,1fr))}.f2{grid-template-columns:minmax(0,1fr)}.brow{grid-template-columns:minmax(0,1fr) auto}.brow .track{grid-column:1/-1;grid-row:2}.ctas .btn{flex:1 1 auto}.hero{align-content:start;padding-top:calc(64vw + 56px)}.hero .illus{top:64px;right:auto;left:16px}.h-craft{top:72px;width:124vw;right:-30vw;opacity:1}.h-shade{background:linear-gradient(0deg,rgba(3,7,19,.96) 0%,rgba(3,7,19,.5) 55%,rgba(3,7,19,0) 75%)}}
+</style>
+</head>
+<body>
+<header class="nav" id="nav">
+  <div class="bar">
+    <a class="brand" href="#top">Rahul Rayal Bugga</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn sm pri js-resume" href="resume.pdf" download="Rahul_Rayal_Bugga_Resume.pdf" style="margin-left:auto">Resume</a>
+  </div>
+</header>
+
+<main id="home">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="h-bg" data-par="0.15"></div>
+    <div class="h-grid"></div>
+    <div class="h-sweep"></div>
+    <div class="h-craft" data-par="0.32"><div class="shadow"></div><div class="float" id="heroCraft"></div></div>
+    <div class="h-shade"></div>
+    <span class="illus">Illustrative render of a lift-plus-cruise eVTOL</span>
+    <div class="h-text">
+      <h1 class="h-name"><span class="rise" style="--d:.15s">Rahul Rayal</span><span class="rise l2" style="--d:.3s">Bugga</span></h1>
+      <p class="h-pos rise" style="--d:.5s">Mechanical Design<b>|</b>Manufacturing<b>|</b>Product Development<b>|</b>Engineering Analysis</p>
+      <p class="h-sub rise" style="--d:.65s">Engineering ideas into functional, manufacturable solutions. M.S. Aerospace Systems Engineering, Wright State University · SOLIDWORKS Certified Professional (CSWP).</p>
+      <div class="ctas rise" style="--d:.8s">
+        <a class="btn pri" href="#projects">View Projects <span class="ar">→</span></a>
+        <a class="btn js-resume" href="resume.pdf" download="Rahul_Rayal_Bugga_Resume.pdf">Download Resume</a>
+      </div>
+    </div>
+    <div class="h-metrics rise" style="--d:1s">
+      <div class="row">
+        <div class="m"><b>36%</b><span>eVTOL structural mass reduction</span></div>
+        <div class="m"><b>0.910</b><span>Minimum margin of safety, 4 load cases</span></div>
+        <div class="m"><b>10%</b><span>UAV aerodynamic drag reduction</span></div>
+        <div class="m"><b>0.51%</b><span>Oblique-shock angle error, Mach 2 CFD</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT (blueprint) -->
+  <section class="band bp" id="about">
+    <div class="wrap ab">
+      <div class="reveal">
+        <h2>From the first sketch to the shop floor.</h2>
+        <p class="lede">I’m a mechanical and aerospace engineer with an M.S. in Aerospace Systems Engineering from Wright State University and a B.Tech. in Aerospace Engineering. My work covers the whole life of a part: I design it, analyze it, choose what it’s made of, test it, and release drawings a fabricator can build from.</p>
+        <p class="lede">As a Graduate Research Assistant, I picked the structural materials for a hybrid eVTOL airframe and verified them with FEA, cutting structural mass by 36%. In earlier internships I redesigned and wind-tunnel-tested UAV components, ran propulsion simulations, and released GD&amp;T drawings straight to fabrication.</p>
+        <div class="edu"><span class="pill">M.S. Aerospace Systems Engineering · Wright State University</span><span class="pill">B.Tech. Aerospace Engineering · Bharath Institute of Science and Technology</span><span class="pill">CSWP · CSWP-DT · CSWA</span></div>
+      </div>
+      <div class="loop reveal" id="loop"></div>
+    </div>
+  </section>
+
+  <!-- EXPERTISE (metal) -->
+  <section class="band metal" id="expertise">
+    <div class="wrap">
+      <div class="xp-head reveal"><h2>Technical expertise</h2><p class="lede" style="margin:0">The software and methods I have used on the projects below, grouped by the work they support.</p></div>
+      <div class="xp reveal" id="xp"></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="band navy" id="projects" style="padding-bottom:0">
+    <div class="wrap p-intro reveal">
+      <h2>Engineering case studies</h2>
+      <p class="lede" style="margin:0;max-width:46ch">Images marked with a green dot are real results from my thesis and course reports. Anything drawn for this site is labelled illustrative.</p>
+    </div>
+  </section>
+
+  <!-- feature: eVTOL -->
+  <section class="feat navy" id="case-evtol" style="padding-top:clamp(40px,6vw,80px)">
+    <div class="feat-top">
+      <div class="reveal"><div class="big36">36%</div><p>lighter airframe structure: 2,892 kg down to 1,847 kg.</p></div>
+      <div class="reveal">
+        <span class="cx">Master’s thesis · Wright State University</span>
+        <h3 style="margin:10px 0 14px">Hybrid Lift-Plus-Cruise / Tilt-Rotor eVTOL Aircraft</h3>
+        <p class="sum mute" style="font-size:17px">An all-aluminum structure weighed about 2,892 kg, almost the aircraft’s whole 2,968 kg take-off budget. I screened CFRP and aluminum with the Ashby method, took loads from CFD, and validated two hybrid configurations in FEA before down-selecting the lighter, stiffer one.</p>
+      </div>
+    </div>
+    <div class="feat-stage">
+      <div class="case-vis unveil"><div class="vis evstage" data-vis="evcad" id="evtolVis"></div><span class="illus real">Real CAD model from my thesis</span><span class="tagr" id="evtolTag">SOLIDWORKS · 26 bodies</span></div>
+      <div class="panel reveal">
+        <div class="seg seg3" role="group" aria-label="Structure"><button type="button" id="bBase" aria-pressed="false">All-Al</button><button type="button" id="bC2" aria-pressed="false">Config 2</button><button type="button" id="bHyb" aria-pressed="true">Config 1</button></div>
+        <div><span class="mute" style="font-size:14px">Structural mass</span><div class="massv" id="massv">1,847.01 kg</div><span class="mute" style="font-size:13px" id="massn">Selected: twill wing, UD fuselage skin, Al 7075-T6 fittings</span></div>
+        <div><div class="mtrack"><div class="mfill" id="mfill" style="width:59.6%"></div><div class="mline" style="left:95.7%"></div></div><p class="mute" style="font-size:13px;margin:10px 0 0">Dashed line: inherited maximum takeoff mass, 2,968 kg.</p></div>
+        <div class="leg" id="leg"></div>
+        <a class="btn pri" href="#evtol">Explore the full project <span class="ar">→</span></a>
+      </div>
+    </div>
+    <div class="feat-body">
+      <div class="reveal"><h4 style="margin-top:0">My contribution</h4><ul class="mute" style="margin:0;padding-left:18px"><li>Built the 26-body airframe in SOLIDWORKS and ran CFD at 50, 60 and 67 m/s.</li><li>Ashby screening of CFRP and aluminum with CLT-reduced laminate properties.</li><li>FEA of two hybrid configurations; down-selected Configuration 1.</li></ul></div>
+      <div class="reveal"><h4 style="margin-top:0">Results</h4><div class="kf" style="margin:0"><div><b>1,045 kg</b><span>removed</span></div><div><b>0.910</b><span>margin of safety</span></div><div><b>31.16 mm</b><span>peak displacement</span></div></div></div>
+      <div class="reveal"><h4 style="margin-top:0">Software and methods</h4><div class="tags"><span class="tag">SOLIDWORKS</span><span class="tag">SOLIDWORKS Simulation</span><span class="tag">Flow Simulation</span><span class="tag">Ashby indices</span><span class="tag">Classical laminate theory</span><span class="tag">14 CFR 25.303</span></div></div>
+    </div>
+  </section>
+
+  <section class="case metal wfeat" id="case-supersonic-wedge">
+    <div class="case-in">
+      <div><div class="case-vis unveil"><div class="vis" data-vis="wedge"></div></div><p class="mute" style="font-size:13.5px;margin:14px 4px 0"><span class="illus real" style="position:static;display:inline-block;margin-right:8px">Real result</span>Converged Mach number contours from my tech report, Figs. 6 and 7. Steger–Warming left of the handle, Lax–Friedrichs right.</p></div>
+      <div class="reveal">
+        <span class="cx">ME 7340 Computational Fluid Dynamics · Technical report with Alec Macchia</span>
+        <h3>Supersonic Wedge Flow at SR-71 Cruise Conditions</h3>
+        <p class="sum">Two finite-volume Euler solvers I co-wrote in MATLAB, checked against exact theory for Mach 2.0 flow over a 15° wedge at 85,000 ft. Drag the slider to see how much sharper Steger–Warming upwinding captures the shock than Lax–Friedrichs.</p>
+        <div class="acc" style="margin:24px 0">
+          <div class="a"><span>Oblique shock angle: 45.114° vs. 45.344° exact</span><b>0.51%</b><i style="--w:51%"></i></div>
+          <div class="a"><span>Wall pressure coefficient vs. 0.4267 exact</span><b>≤ 0.12%</b><i style="--w:12%"></i></div>
+          <div class="a"><span>Wave-drag coefficient: 0.2210 vs. 0.2209</span><b>0.05%</b><i style="--w:5%"></i></div>
+        </div>
+        <div class="vs"><div><b>2–3 cells</b><span>Shock width, Steger–Warming</span></div><div><b>6–8 cells</b><span>Shock width, Lax–Friedrichs</span></div><div><b>1,657</b><span>Iterations to 10⁻⁹, SW</span></div><div><b>2,483</b><span>Iterations to 10⁻⁹, Lax</span></div></div>
+        <div class="ctas" style="margin-top:28px"><a class="btn pri" href="#supersonic-wedge">Explore the full study <span class="ar">→</span></a></div>
+      </div>
+    </div>
+  </section>
+
+  <div id="cases"></div>
+
+  <!-- also: CAD/manufacturing -->
+  <section class="case bp" id="case-cad">
+    <div class="also">
+      <div class="reveal">
+        <span class="cx">Sai Auto CAD Pvt. Ltd. · CAD Design Internship</span>
+        <h3>Mechanical CAD Design and Manufacturing</h3>
+        <p class="sum">2D drawings and 3D models in SOLIDWORKS with complete GD&amp;T callouts, released directly to shop-floor fabrication. Resolved tolerance stack-up conflicts on assemblies before fabrication, preventing scrap and schedule loss.</p>
+        <div class="tags" style="margin:18px 0 24px"><span class="tag">SOLIDWORKS</span><span class="tag">GD&amp;T</span><span class="tag">Tolerance stack-up</span><span class="tag">Production drawing release</span></div>
+        <a class="btn" href="#cad-manufacturing">Explore the full project <span class="ar">→</span></a>
+      </div>
+      <div class="case-vis unveil tilt"><div class="vis" data-vis="cad"></div><span class="illus">Illustrative drawing, not project work</span></div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="band metal" id="experience">
+    <div class="wrap ex">
+      <div class="sticky reveal"><h2>Professional experience</h2><p class="lede" style="margin-top:18px">Research, aerospace internships and CAD work, from 2020 to 2026.</p></div>
+      <div class="tl" id="tl"></div>
+    </div>
+  </section>
+
+  <!-- EDUCATION + CERTS + PUBLICATION -->
+  <section class="band bp" id="education">
+    <div class="wrap ed">
+      <div class="reveal"><h2 style="margin-bottom:24px">Education</h2>
+        <div class="list">
+          <div class="r"><div><b>M.S. Aerospace Systems Engineering</b><span class="mute">Wright State University, Dayton, OH</span></div><span class="d">2024 – 2026</span></div>
+          <div class="r"><div><b>B.Tech. Aerospace Engineering</b><span class="mute">Bharath Institute of Science and Technology, Chennai, India</span></div><span class="d">2019 – 2023</span></div>
+        </div>
+      </div>
+      <div class="reveal"><h2 style="margin-bottom:24px">Certifications</h2><div class="list" id="certs"></div></div>
+    </div>
+    <div class="pub reveal" id="publications">
+      <div>
+        <span class="cx">Publication · Master’s thesis · August 2026</span>
+        <h3>Structural Design, Material Selection, and Trade Study of a Hybrid Lift-Plus-Cruise / Tilt-Rotor eVTOL Aircraft</h3>
+        <p class="mute">Wright State University · Advisor: Dr. Darryl K. Ahner · Published through the OhioLINK Electronic Theses and Dissertations Center.</p>
+        <div class="ctas" style="margin-top:20px"><a class="btn pri" href="https://rave.ohiolink.edu/etdc/view?acc_num=wright1781695301428908" target="_blank" rel="noopener">Read on OhioLINK <span class="ar">↗</span></a><a class="btn" href="#evtol">Project page</a></div>
+      </div>
+      <svg class="seal" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="ring" d="M100 100m-78 0a78 78 0 1 1 156 0a78 78 0 1 1-156 0"/></defs><circle cx="100" cy="100" r="96" fill="none" stroke="rgba(190,210,250,.35)"/><circle cx="100" cy="100" r="62" fill="none" stroke="rgba(190,210,250,.25)"/><text font-size="12.5" fill="#9cc4ff" letter-spacing="2"><textPath href="#ring">OHIOLINK ETD CENTER · WRIGHT STATE UNIVERSITY · 2026 ·</textPath></text><text x="100" y="96" text-anchor="middle" fill="#fff" font-family="Archivo" font-weight="800" font-size="30">M.S.</text><text x="100" y="122" text-anchor="middle" fill="#a5b1c5" font-size="13">Thesis</text></svg>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="band contact" id="contact">
+    <div class="wrap">
+      <div class="c-head reveal"><h2>Open to opportunities in Mechanical Design, Manufacturing, Product Development, and Engineering Analysis.</h2></div>
+      <div class="cg">
+        <div class="ci reveal">
+          <div><span><small>Name</small>Rahul Rayal Bugga</span></div>
+          <div><span><small>Email</small><a href="mailto:rahulroyal6299@gmail.com">rahulroyal6299@gmail.com</a></span><button class="btn sm" type="button" id="cpe">Copy</button></div>
+          <div><span><small>LinkedIn</small><a href="https://www.linkedin.com/in/rahul-rayal-bugga" target="_blank" rel="noopener">linkedin.com/in/rahul-rayal-bugga</a></span></div>
+          <div><span><small>Location</small>United States</span></div>
+          <div><span><small>Resume</small>PDF, 2 pages</span><a class="btn sm js-resume" href="resume.pdf" download="Rahul_Rayal_Bugga_Resume.pdf">Download</a></div>
+        </div>
+        <form id="cf" class="reveal" novalidate>
+          <div class="f2">
+            <label for="f-name">Your name<input id="f-name" autocomplete="name" required></label>
+            <label for="f-mail">Your email<input id="f-mail" type="email" autocomplete="email" required></label>
+          </div>
+          <label for="f-co">Company or team<input id="f-co" autocomplete="organization"></label>
+          <label for="f-msg">Message<textarea id="f-msg" required></textarea></label>
+          <div class="ctas"><button class="btn pri" type="submit">Prepare email <span class="ar">→</span></button></div>
+          <p class="mute" id="ferr" style="margin:0;font-size:14px" aria-live="polite">Your message opens in your own email app, addressed to me.</p>
+          <div class="out" id="fout"><span>Your email is ready. If your email app did not open, copy the message and send it to rahulroyal6299@gmail.com.</span><div class="ctas"><a class="btn sm pri" id="fmail" href="mailto:rahulroyal6299@gmail.com">Open in email app</a><button class="btn sm" type="button" id="fcopy">Copy message</button></div></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<main id="proj"><div id="pbody"></div></main>
+
+<footer><div class="wrap"><span>© 2026 Rahul Rayal Bugga · Mechanical Design &amp; Manufacturing Engineer</span><span><a href="mailto:rahulroyal6299@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/rahul-rayal-bugga" target="_blank" rel="noopener">LinkedIn</a> · <a class="js-resume" href="resume.pdf" download="Rahul_Rayal_Bugga_Resume.pdf">Resume (PDF)</a> · Illustrative visuals are labelled on the page.</span></div></footer>
+<div class="toast" id="toast" role="status"></div>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Figure viewer"><div class="tb"><span>Figure viewer · use ← → keys</span><button class="btn sm" type="button" id="lbX">Close ✕</button></div><div class="st"><img id="lbImg" alt=""></div><div><p class="cap" id="lbCap"></p><div class="nv"><button class="btn sm" type="button" id="lbP">← Previous</button><button class="btn sm" type="button" id="lbN">Next →</button></div></div></div>
+
+<script>
+{
+document.documentElement.classList.add('js');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ================= CONTENT (edit here) =================
+   Add a real image to a project: put the file beside index.html and give
+   the figure a third value, e.g. ['FEA stress result','caption','fea.jpg'].  */
+const LOOP=[
+ ['M4 20l6-6M14 4l6 6-9 9H5v-6z','Design','Mechanical and structural design, assemblies, redesign for lower mass and drag.'],
+ ['M3 12h4l3-8 4 16 3-8h4','Analyze','FEA in SOLIDWORKS Simulation, CFD in ANSYS Fluent, load cases and margins of safety.'],
+ ['M4 7h16M4 12h16M4 17h16M8 4l3 16M15 4l3 16','Select materials','Ashby indices and classical laminate theory to choose between CFRP and aluminum.'],
+ ['M9 3v6L4 19a1 1 0 001 1h14a1 1 0 001-1L15 9V3M8 3h8','Test and validate','3D-printed prototypes, wind tunnel testing, simulation compared with measured data.'],
+ ['M3 21h18M5 21V10l7-6 7 6v11M9 21v-6h6v6','Release to manufacturing','GD&T drawings, tolerance stack-ups, DFM, DFA, FMEA and BOM documentation.']];
+const XP=[
+ ['M4 8l8-4 8 4v8l-8 4-8-4zM4 8l8 4 8-4M12 12v8','CAD and design',['SOLIDWORKS','Siemens NX','CATIA V5','AutoCAD','3D modeling','Assembly design','GD&T (ASME Y14.5)','Tolerance stack-up','Production drawing release']],
+ ['M3 20h18M5 20L12 4l7 16M8 14h8','Structural and thermal',['SOLIDWORKS Simulation','ANSYS Fluent','FEA','Structural analysis','Thermal analysis','Heat transfer','Mesh refinement','Margin of safety','Load case evaluation']],
+ ['M12 9a3 3 0 100 6 3 3 0 000-6zM12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2','Manufacturing',['DFM','DFA','FMEA','BOM documentation','Drawing release','Prototype development','Material selection','3DEXPERIENCE PDM']],
+ ['M3 7h18M3 12h18M3 17h18M7 4l3 16M14 4l3 16','Materials',['CFRP','T800HB twill','T1100GC UD tape','Aluminum 2xxx','Aluminum 7xxx','Classical laminate theory','Ashby indices']],
+ ['M8 8l-5 4 5 4M16 8l5 4-5 4M14 5l-4 14','Programming',['MATLAB','Python','LaTeX','Finite difference','Finite volume']]];
+const JOBS=[
+ ['Graduate Research Assistant','Wright State University','May 2025 – June 2026',['Selected the primary structural materials through a trade study combining Ashby selection indices, classical lamination theory and finite element verification, cutting structural mass from a 2,892 kg all-aluminum baseline to 1,847 kg (36%).','Built a 26-body structural FEA model in SOLIDWORKS Simulation with second-order triangular shell elements and validated two hybrid configurations under a representative operational loading, returning a margin of safety of 0.910 against Al 7075-T6 yield.','Down-selected T800HB twill CFRP for the wing structure, T1100GC unidirectional tape for the fuselage skin and Al 7075-T6 at the pylons, frames, nacelle, V-tail fittings and landing-gear interface: 337 kg lighter with 44% less deflection than the reversed assignment.','Refined the CFD mesh from 97,859 to 791,533 fluid cells for grid-independent aerodynamic results before locking geometry.','Wrote, defended and published the thesis through the OhioLINK ETD Center with the supporting drawing set and analysis documentation.']],
+ ['Drone Technology Intern','Brahmastra Aerospace','January 2022 – April 2022',['Redesigned UAV structural components in SOLIDWORKS and verified the geometry with CFD, cutting aerodynamic drag by 10%.','Built and wind-tunnel-tested 3D-printed prototypes, comparing measured force and pressure data with simulation and revising geometry where they diverged.','Ran an FMEA on airframe structural components to identify failure modes before production release.']],
+ ['Rocket Propulsion Intern','MARS Exploration Pvt. Ltd.','September 2021 – December 2021',['Developed propulsion simulations that exposed inefficiencies in the fuel-flow model, improving predicted fuel efficiency by 5%.','Performed GD&T and tolerance stack-up analysis on propulsion component interfaces to confirm dimensional compliance at mating features.','Documented simulation methodology and results in engineering reports the team reused as the baseline for later design cycles.']],
+ ['CAD Design Intern','Sai Auto CAD Pvt. Ltd.','June 2020 – August 2020',['Produced 2D drawings and 3D models in SOLIDWORKS with complete GD&T callouts, released directly to shop-floor fabrication.','Resolved tolerance stack-up conflicts on assemblies before fabrication, preventing scrap and schedule loss.']]];
+const CERTS=[['SOLIDWORKS Certified Professional (CSWP)','Dassault Systèmes','Dec 2025'],['SOLIDWORKS Drawing Tools Professional (CSWP-DT)','Dassault Systèmes','Dec 2025'],['SOLIDWORKS Certified Associate (CSWA)','Dassault Systèmes','Dec 2025'],['3DEXPERIENCE 3DSwymer Associate','Dassault Systèmes','Dec 2025'],['MATLAB Onramp','MathWorks','Mar 2025'],['MATLAB Programming Constructs','MathWorks','Dec 2025'],['Siemens NX','Udemy','Nov 2026'],['Geometric Dimensioning and Tolerancing','Udemy','Nov 2026']];
+const MATS=[['Wing structure','T800HB 6K 2×2 twill CFRP','Cross-ply stiffness: 44% less wing deflection than UD tape in the same place'],['Fuselage skin','T1100GC24K unidirectional tape','With the twill wing, the lightest combination: 337 kg below the reversed assignment'],['Lift-rotor pylons, frames and bulkheads, tilt-rotor nacelle, V-tail fittings, landing-gear interface','Aluminum 7075-T6','Load-introduction features: ductility, damage tolerance, inspectability']];
+const PROJ=[
+ {id:'evtol',vis:'evcad',bg:'navy',title:'Hybrid Lift-Plus-Cruise / Tilt-Rotor eVTOL Aircraft',ctx:'Master’s thesis · Wright State University · Advisor: Dr. Darryl K. Ahner',team:'Individual M.S. thesis research.',
+  sum:'Structural design, material selection and trade study for a hybrid eVTOL airframe: CAD in SOLIDWORKS, external aerodynamics in Flow Simulation, and FEA validation of two composite/aluminum configurations.',
+  kf:[['36%','Structural mass vs. all-aluminum'],['1,847.01 kg','Down-selected structure'],['0.910','Margin of safety, Al 7075-T6 yield'],['89.01 m/s','Peak local velocity at 67 m/s'],['791,533','CFD fluid cells']],
+  over:['The airframe had to fit an inherited design point from an earlier MBSE sizing loop: a maximum take-off weight of about 2,968 kg and a hover power of 773 kW. An all-aluminum structure came out at about 2,892 kg, which pushed the aircraft over that budget, so it was eliminated.','I screened aluminum alloys and CFRP with the Ashby specific-property framework, reducing the composite laminae with classical lamination theory before ranking. Aerodynamic loads came from CFD at 50, 60 and 67 m/s, and two hybrid configurations were then compared in FEA to pick the final structure.'],
+  contrib:['Built the 26-body airframe model in SOLIDWORKS, shared by the CFD and FEA studies so pressures transfer without remapping.','Ran SOLIDWORKS Flow Simulation at three forward-flight speeds, refining the mesh from 97,859 to 791,533 fluid cells.','Validated two hybrid configurations in SOLIDWORKS Simulation and down-selected Configuration 1.','Wrote, defended and published the thesis through the OhioLINK ETD Center.'],
+  steps:[['Requirements','Design point inherited from MBSE sizing: MTOW ≈ 2,968 kg, hover power 773 kW.'],['Material screening','Ashby indices for bending panels (M1) and tension members (M2), with CLT-reduced laminate properties.'],['Aerodynamic loads','Flow Simulation at 50, 60 and 67 m/s with rotor blades suppressed.'],['FEA and down-select','Configuration 1 vs. Configuration 2 under a representative operational loading.']],
+  mass:[['All-aluminum baseline (eliminated)',2892,''],['Configuration 2: UD wing / twill fuselage',2184.11,'mid'],['Configuration 1: twill wing / UD fuselage (selected)',1847.01,'win']],
+  gal:[
+   {t:'Airframe CAD',figs:[{s:'img/ev_cad_iso.webp',t:'26-body LPC/TR airframe in SOLIDWORKS',c:'Lift-rotor pylons, forward tilt-rotor nacelle, V-tail and landing gear',src:'Thesis, from the Fig. 6.11 screenshot (axis marker removed)'},{s:'img/ev_cad_fuselage.webp',t:'Internal rib structure of the fuselage',src:'Thesis, Fig. 4.2'},{s:'img/ev_cad_side.webp',t:'Overall configuration, side view',src:'Thesis, Fig. 4.1'},{s:'img/ev_cad_wing.webp',t:'Wing structure',src:'Thesis, Fig. 4.3'},{s:'img/ev_cad_vtail.webp',t:'Control surface arrangement',src:'Thesis, Fig. 4.4'}]},
+   {t:'External aerodynamics (CFD)',figs:[{s:'img/ev_cfd_v67.webp',t:'Velocity at V∞ = 67 m/s, Configuration 1',c:'Peak local velocity 89.01 m/s at the wing–pylon junction',src:'Thesis, Fig. 5.10'},{s:'img/ev_cfd_p67.webp',t:'Static pressure at V∞ = 67 m/s',c:'Suction peak above the wing–pylon junction',src:'Thesis, Fig. 5.11'},{s:'img/ev_cfd_v50.webp',t:'Velocity at V∞ = 50 m/s',src:'Thesis, Fig. 5.6'},{s:'img/ev_cfd_v60.webp',t:'Velocity at V∞ = 60 m/s',src:'Thesis, Fig. 5.8'},{s:'img/ev_cfd_surf50.webp',t:'Surface-velocity overlay at 50 m/s',src:'Thesis, Fig. 5.7'},{s:'img/ev_cfd_mesh.webp',t:'Computational mesh, symmetry plane',src:'Thesis, Fig. 5.2'}]}],
+  figs:[],
+  tools:['SOLIDWORKS','SOLIDWORKS Flow Simulation','SOLIDWORKS Simulation','Ashby method','Classical lamination theory','MBSE','LaTeX']},
+ {id:'supersonic-wedge',vis:'wedge',bg:'navy',title:'Supersonic Wedge Flow and Shock Tube Solver',ctx:'ME 7340 Computational Fluid Dynamics · Wright State University · Technical report with Alec Macchia',team:'Two-author team project with Alec Macchia. The report does not split out individual contributions.',
+  sum:'Two finite-volume Euler solvers, Lax–Friedrichs and Steger–Warming flux vector splitting, written in MATLAB and checked against exact solutions for a shock tube and for Mach 2 flow over a 15° wedge at SR-71 cruise conditions.',
+  kf:[['0.51%','Shock angle error (SW)'],['0.12%','Max wall Cp error'],['0.05%','Wave-drag Cd error'],['1,657','SW iterations vs. 2,483 Lax']],
+  over:['The study compares two ways of computing the flux between cells for the inviscid, compressible Euler equations: the symmetric Lax–Friedrichs average and characteristic-based Steger–Warming upwinding. Both run inside the same cell-centered finite-volume framework, so the flux scheme is the only difference between the solutions.','Two benchmarks test them. The 1-D shock tube runs at pressure ratios of 10, 20 and 100, with a five-mesh grid-refinement study at 100. The 2-D case is steady Mach 2.0 flow over a 15° wedge, with freestream properties from the U.S. Standard Atmosphere at 85,000 ft to represent the SR-71 Blackbird at cruise altitude.'],
+  contrib:['Implemented Lax–Friedrichs and Steger–Warming interface fluxes in a common cell-centered finite-volume solver (MATLAB).','Embedded the wedge in a 100 × 100 Cartesian grid (h = 0.01 m) using a rotated freestream initial condition and a pressure-only slip-wall flux.','Validated against the analytical θ–β–M oblique-shock solution and exact Riemann solutions.','Ran a grid-refinement study and compared convergence histories, shock resolution and entropy production.'],
+  steps:[['Formulate','Inviscid, compressible Euler equations in conservative form; ideal gas, γ = 1.4, R = 287 J/(kg·K).'],['Discretize','Cell-centered finite volume on a uniform Cartesian mesh with explicit forward-Euler time integration.'],['Flux schemes','Lax–Friedrichs (symmetric average plus Rusanov-type dissipation) vs. Steger–Warming flux vector splitting.'],['Validate','Exact Riemann solutions for the shock tube; Newton iteration on the θ–β–M relation for the wedge.']],
+  setup:[['Freestream Mach','M∞ = 2.0'],['Wedge half-angle','θw = 15°'],['Altitude','85,000 ft (U.S. Std. Atmosphere)'],['p∞','2,183.71 Pa'],['T∞','222.558 K'],['ρ∞','0.03418 kg/m³'],['V∞','598.1 m/s'],['Grid','100 × 100, h = 0.01 m'],['Convergence tolerance','10⁻⁹']],
+  t5:[['Shock angle β (deg)','~45.4','45.114','45.344'],['Post-shock Mach M₂','~1.44','~1.45','1.4458'],['Pressure ratio p₂/p∞','2.1947','2.1947','2.1947'],['Temperature ratio T₂/T∞','1.2694','1.2694','1.2694'],['Stagnation pressure ratio','0.9524','0.9524','0.9524'],['Wall Cp','0.4272','0.4269','0.4267'],['Wave-drag Cd','0.2210','0.2210','0.2209']],
+  gal:[
+   {t:'Oblique shock: Mach 2 wedge',figs:[{s:'img/wedge_sw_all.webp',t:'Steger–Warming FVS converged contours',c:'Mach number, pressure, density and entropy production',src:'Tech report, Fig. 7'},{s:'img/wedge_lax_all.webp',t:'Lax–Friedrichs converged contours',c:'Mach number, pressure, density and entropy production',src:'Tech report, Fig. 6'},{s:'img/wedge_cp.webp',t:'Wall pressure coefficient along the wedge',c:'Lax (blue), SW (red), analytical Cp = 0.4267',src:'Tech report, Fig. 8'},{s:'img/wedge_conv.webp',t:'Iterative convergence',c:'Max density change per iteration; SW 1,657 vs. Lax 2,483 iterations',src:'Tech report, Fig. 9'}]},
+   {t:'1-D shock tube',figs:[{s:'img/tube_lax_vs_sw.webp',t:'Lax vs. Steger–Warming, P = 100',c:'Case 3 at t = 3.9 ms',src:'Tech report, Fig. 4'},{s:'img/tube_sw.webp',t:'Steger–Warming profiles, all cases',c:'Pressure, entropy, velocity, Mach, density, mass flux',src:'Tech report, Fig. 2'},{s:'img/tube_lax.webp',t:'Lax profiles, all cases',c:'Pressure, entropy, velocity, Mach, density, mass flux',src:'Tech report, Fig. 1'},{s:'img/tube_grid.webp',t:'SW grid refinement, P = 100',c:'N = 50 to 400 cells',src:'Tech report, Fig. 5'},{s:'img/tube_entropy.webp',t:'Entropy production, Lax vs. SW',c:'Δs/R for all three pressure ratios',src:'Tech report, Fig. 3'}]}],
+  tools:['MATLAB','Finite volume method','Lax–Friedrichs','Steger–Warming FVS','Riemann problem','Oblique shock theory','AIAA reporting']},
+ {id:'uav',vis:'uav',bg:'metal',home:true,title:'UAV Structural Design and CFD Analysis',ctx:'Brahmastra Aerospace · Drone Technology Internship',
+  sum:'Redesigned UAV structural components for lower drag, checked them with CFD, then proved the change with 3D-printed prototypes in a wind tunnel.',
+  kf:[['10%','Drag reduction'],['CFD','Checked by wind tunnel tests'],['FMEA','Before release']],
+  over:['The internship focused on lowering drag on UAV structural components without losing structural function, and proving the change with both simulation and physical testing.'],
+  contrib:['Redesigned UAV structural components in SOLIDWORKS.','Verified the geometry with CFD.','Built and wind-tunnel-tested 3D-printed prototypes; compared measured force and pressure data with simulation and revised geometry where they diverged.','Ran an FMEA on airframe structural components before production release.'],
+  steps:[['Redesign','Reworked UAV structural components in SOLIDWORKS.'],['CFD verification','Checked the new geometry’s aerodynamics in simulation.'],['Prototype','Built 3D-printed test articles.'],['Wind tunnel test','Compared measured force and pressure data with simulation, revising geometry where they diverged.'],['FMEA','Identified airframe failure modes before production release.']],
+  figs:[],
+  tools:['SOLIDWORKS','CFD','3D printing','Wind tunnel testing','FMEA']},
+ {id:'structural-fea',vis:'fearl',bg:'navy',home:true,title:'Structural FEA and Configuration Down-Select',ctx:'Master’s thesis · Wright State University',team:'Individual M.S. thesis research.',
+  sum:'Static FEA of the 26-body eVTOL airframe in SOLIDWORKS Simulation, comparing two hybrid CFRP/aluminum configurations under the same loading and picking the stiffer, lighter one.',
+  kf:[['0.910','Margin of safety vs. Al 7075-T6 yield'],['263.3 MPa','Peak von Mises stress'],['−337 kg','vs. the reversed assignment']],
+  over:['Both configurations share one geometry and one mesh; only the CFRP assignment between the wing structure and the fuselage skin is swapped. Configuration 1 puts T800HB 6K 2×2 twill on the wing and T1100GC24K unidirectional tape on the fuselage skin; Configuration 2 reverses them. Aluminum 7075-T6 stays at the pylons, frames and bulkheads, tilt-rotor nacelle, V-tail fittings and landing-gear interface in both.','Each of the four lift-rotor pylons carries 3,365.94 N downward (13,463.74 N in total, about 46% of the full hover-weight reaction), with the airframe fixed at the landing-gear interface. The thesis treats this as a screening load for comparing configurations; full load substantiation under the 14 CFR § 25.303 limit and ultimate framework (load cases LC1–LC4) is defined as the next design phase.'],
+  contrib:['Idealized the 26 bodies as mid-surface shells and meshed them with second-order triangular shell elements, refined at the wing–pylon fittings.','Ran a mesh-convergence study: peak stress changed by 2.4% from baseline to fine mesh.','Compared stress, strain, displacement and mass for both configurations and down-selected Configuration 1.'],
+  steps:[['Idealize','26-body geometry shared with CFD; shells at mid-surface with wall thickness as a property.'],['Mesh','Second-order triangular shells, refined at fittings; 2.4% discretization uncertainty.'],['Load','4 × 3,365.94 N at the pylons; fixed at the landing-gear interface.'],['Compare','Two material configurations on identical geometry and load.']],
+  t69:[['Peak von Mises stress (MPa)','263.3','258.8','−1.7%'],['Margin of safety (vs. Al 7075-T6 yield)','0.910','0.943','+3.6%'],['Peak equivalent strain','1.567 × 10⁻³','2.268 × 10⁻³','+44.7%'],['Peak total displacement (mm)','31.16','44.93','+44.2%'],['Wing-deflection ratio (% semi-span)','0.45','0.65','+44.4%'],['Structural mass (kg)','1,847.01','2,184.11','+18.2%'],['Structural mass fraction (% MTOW)','62.2','73.6','+11.4 pts'],['Systems-mass margin (kg)','1,120.99','783.89','−30.1%']],
+  gal:[
+   {t:'Configuration 1 results (selected)',figs:[{s:'img/ev_c1_stress.webp',t:'Von Mises stress, Configuration 1',c:'Peak 263.3 MPa at the wing–pylon attachment',src:'Thesis, Fig. 6.4'},{s:'img/ev_c1_disp.webp',t:'Total displacement, Configuration 1',c:'Peak 31.16 mm; deformation shown at 42.69×',src:'Thesis, Fig. 6.6'},{s:'img/ev_c1_strain.webp',t:'Equivalent strain, Configuration 1',c:'Peak 1.567 × 10⁻³',src:'Thesis, Fig. 6.5'},{s:'img/ev_c1_stress_top.webp',t:'Von Mises stress, top view',src:'Thesis, Fig. 6.4'},{s:'img/ev_c1_disp_top.webp',t:'Displacement, top view',src:'Thesis, Fig. 6.6'}]},
+   {t:'Model setup',figs:[{s:'img/ev_fea_loads.webp',t:'Applied pylon loads and landing-gear restraint',src:'Thesis, Fig. 6.3'},{s:'img/ev_fea_mesh.webp',t:'Shell-element mesh',src:'Thesis, Fig. 6.2'}]}],
+  figs:[],
+  tools:['SOLIDWORKS Simulation','Linear static FEA','Shell elements','Mesh convergence','CFRP laminates','Al 7075-T6']},
+ {id:'cfd-solvers',vis:'mosaic',bg:'metal',home:true,title:'CFD Numerical Solver Development',ctx:'ME 7340 Computational Fluid Dynamics · Wright State University · Advisor: Jose Camberos · Jan – May 2026',team:'Team projects with Alec Macchia (Project 3 also with Dan Parmenter). The reports do not split out individual contributions.',
+  sum:'Five MATLAB studies covering parabolic, hyperbolic, elliptic and nonlinear model equations up to the 1-D Euler equations, each checked against an analytical or exact solution and written up in AIAA format.',
+  kf:[['0.7–3.7%','Shock tube p₂ error, 10:1 to 100:1'],['< 1%','Laplace max error, all 5 methods'],['ω ≈ 1.780','Optimal SOR factor']],
+  over:['A semester of numerical-methods work, each study building a solver from scratch, testing its stability and measuring its accuracy against an exact solution. The figures below are taken directly from the submitted reports.'],
+  contrib:['Implemented FTCS, BTCS, Crank–Nicolson and Du Fort–Frankel for transient Couette flow, with von Neumann stability analysis and empirical order of accuracy.','Solved the 1-D wave equation with the leap-frog (CTCS) scheme and the 2-D Laplace equation with five iterative methods.','Compared upwind, Lax, Lax–Wendroff and FTCS on the inviscid and viscous Burgers’ equation.','Built a Steger–Warming flux-vector-splitting shock tube solver for the 1-D Euler equations.'],
+  steps:[['Parabolic','Couette flow diffusion: four time-advance schemes.'],['Hyperbolic','Wave equation: leap-frog (CTCS).'],['Elliptic','Laplace equation: five iterative solvers.'],['Nonlinear','Burgers’ equation: shock formation.'],['Euler','Shock tube: Steger–Warming FVS.']],
+  studies:[
+   {t:'Parabolic diffusion: transient Couette flow',doc:'Project 1',team:'with Alec Macchia',
+    sum:'Four finite-difference schemes for the 1-D diffusion equation applied to Couette flow of SAE-30 oil (ν = 2.17 × 10⁻⁴ m²/s) between plates 40 mm apart, upper plate at 40 m/s, grid spacing h = L/40 = 1 mm, compared against the Fourier-series solution.',
+    res:[['r < 0.5','Stable at Δt = 0.001 and 0.002 s'],['Δt = 0.00232 s','FTCS turns unstable (r = 0.5034)'],['L2 ≈ 10⁻⁵','Crank–Nicolson, lowest error'],['≈ 1.97–1.98','Spatial order (theory: 2)']],
+    note:'The temporal order-of-accuracy study did not match theory; the report attributes this to the time-step range chosen.',
+    figs:[{s:'img/p1_compare.webp',t:'Four schemes vs. analytical at t = 0.25 s',src:'Project 1, Fig. 2'},{s:'img/p1_btcs.webp',t:'BTCS transient velocity profiles',src:'Project 1, Fig. 1'},{s:'img/p1_unstable.webp',t:'FTCS instability beyond the stability limit',src:'Project 1, Fig. 3'},{s:'img/p1_order_x.webp',t:'Spatial empirical order of accuracy',src:'Project 1, Fig. 8'},{s:'img/p1_err1.webp',t:'Error distribution at t = 1 s',src:'Project 1, Fig. 5'},{s:'img/p1_dt.webp',t:'Effect of time step on BTCS error',src:'Project 1, Fig. 6'}]},
+   {t:'Hyperbolic wave equation: leap-frog (CTCS)',doc:'Project 2',team:'with Alec Macchia',
+    sum:'Second-order leap-frog scheme over one full wave period (t = 2 s), N = 60 intervals at CFL σ = 0.8, compared with D’Alembert’s solution.',
+    res:[['1.8752','RMS error after one period'],['0.65–0.95','CFL range run stably'],['2.15','Empirical spatial order']],
+    note:'The temporal study gave a slope of 2.2750 with an unexpected sign; the report attributes this to other error sources at the chosen reference mesh.',
+    figs:[{s:'img/p2_period.webp',t:'Numerical vs. analytical after one period',src:'Project 2, Fig. 2'},{s:'img/p2_evolution.webp',t:'Pulse splitting and reflection over time',src:'Project 2, Fig. 3'},{s:'img/p2_order_x.webp',t:'Spatial convergence study',src:'Project 2, Fig. 5'},{s:'img/p2_init.webp',t:'Initial displacement profile',src:'Project 2, Fig. 1'}]},
+   {t:'Elliptic Laplace equation: five iterative solvers',doc:'Project 3',team:'with Alec Macchia and Dan Parmenter',
+    sum:'Steady 2-D heat conduction on a 1 m × 2 m domain with Dirichlet boundaries, solved by Point Jacobi, Gauss–Seidel, PSOR, Line Gauss–Seidel and LSOR, compared with a Fourier-series solution.',
+    res:[['< 1%','Max error, all methods'],['3,606 → 136','Iterations, Jacobi to LSOR'],['ω ≈ 1.780','Optimal SOR, analytical and empirical'],['10⁻¹³','Convergence tolerance']],
+    figs:[{s:'img/p3_sor_vs_exact.webp',t:'Point SOR vs. analytical solution',src:'Project 3, Fig. 1'},{s:'img/p3_conv_all.webp',t:'Iterative convergence, all methods',src:'Project 3, Fig. 7'},{s:'img/p3_omega.webp',t:'Relaxation factor study, point vs. line SOR',src:'Project 3, Fig. 5'},{s:'img/p3_error.webp',t:'PSOR error distribution, max < 1%',src:'Project 3, Fig. 2'},{s:'img/p3_line.webp',t:'Line Gauss–Seidel vs. LSOR',src:'Project 3, Fig. 4'},{s:'img/p3_mesh.webp',t:'Coarse vs. fine mesh, Point Jacobi',src:'Project 3, Fig. 3'}]},
+   {t:'Burgers’ equation: shock formation',doc:'Project 4',team:'with Alec Macchia',
+    sum:'Inviscid and viscous Burgers’ equation in conservative form, solved with upwind, Lax, Lax–Wendroff and FTCS to see how each scheme handles a shock that forms from a smooth start.',
+    res:[['1st order','Upwind, Lax: stable, smeared shock'],['2nd order','Lax–Wendroff: sharp, with dispersion'],['FTCS','Unstable for this problem']],
+    figs:[{s:'img/p4_shock_compare.webp',t:'All four schemes near the shock at t = 0.20 s',src:'Project 4, Fig. 5'},{s:'img/p4_laxwendroff.webp',t:'Lax–Wendroff, inviscid',src:'Project 4, Fig. 4'},{s:'img/p4_upwind.webp',t:'Upwind, inviscid',src:'Project 4, Fig. 2'},{s:'img/p4_ftcs.webp',t:'FTCS, inviscid',src:'Project 4, Fig. 1'},{s:'img/p4_visc_0001.webp',t:'Viscous, μ = 0.001',src:'Project 4, Fig. 6'},{s:'img/p4_visc_0030.webp',t:'Viscous, μ = 0.030',src:'Project 4, Fig. 10'}]},
+   {t:'1-D Euler shock tube: Steger–Warming FVS',doc:'Project 5',team:'with Alec Macchia',
+    sum:'The Riemann problem on a 10 m tube with N = 1000 cells, diaphragm at 5 m, run to t = 0.006 s at pressure ratios of 10, 20 and 100, with no artificial viscosity.',
+    res:[['0.7%','p₂ error at 10:1'],['1.0%','p₂ error at 20:1'],['3.7%','p₂ error at 100:1'],['O(dx)','First-order convergence']],
+    table:{h:['Case','p₂/p_R (SW)','p₂/p_R (exact)','u₂ SW (m/s)','u₂ exact (m/s)','Error in p₂'],r:[['10:1','3.01','3.031','291','293','0.7%'],['20:1','3.69','3.729','391','399','1.0%'],['100:1','6.89','7.155','561','587','3.7%']]},
+    figs:[{s:'img/p5_flow.webp',t:'Shock tube flow field, P = 100 at t = 3.9 ms',src:'Project 5, Fig. 1'},{s:'img/p5_conv.webp',t:'Convergence history',src:'Project 5, Fig. 2'}]}],
+  figs:[],
+  tools:['MATLAB','Finite difference methods','Finite volume methods','Von Neumann stability','Order-of-accuracy studies','LaTeX','AIAA reporting']},
+ {id:'nose-cone',vis:'cone',bg:'navy',home:true,title:'Missile Nose Cone Aerodynamics',ctx:'Academic project · ANSYS Fluent',
+  sum:'Mach 2 simulations of candidate nose cone geometries, checked against wind-tunnel data, then ranked by drag.',
+  kf:[['Mach 2','Supersonic flow'],['Fluent','ANSYS CFD'],['Cd','Ranked by drag']],
+  over:['A comparison of nose cone shapes in supersonic flow, with the simulations checked against wind-tunnel data before the ranking was trusted.'],
+  contrib:['Built ANSYS Fluent simulations of Mach 2 flow over candidate nose cone geometries.','Compared computed shock structures and surface pressures against wind-tunnel data.','Ranked drag coefficients to identify the lowest-drag supersonic nose cone.'],
+  steps:[['Model','ANSYS Fluent simulations of Mach 2 flow over each geometry.'],['Compare','Shock structures and surface pressures checked against wind-tunnel data.'],['Rank','Drag coefficients ranked to find the lowest-drag nose cone.']],
+  figs:[],
+  tools:['ANSYS Fluent','Supersonic CFD','Wind tunnel data validation']},
+ {id:'aircraft-design',vis:'airliner',bg:'bp',home:true,title:'Commercial Aircraft Conceptual Design',ctx:'Academic project · CATIA V5',
+  sum:'A clean-sheet 180-passenger transport configured in CATIA V5, with structural sizing and aerodynamic performance checked against standard load cases.',
+  kf:[['180','Passengers'],['CATIA V5','Configuration'],['Positive','Margins on primary members']],
+  over:['A conceptual transport aircraft taken from configuration through first-pass structural and aerodynamic checks.'],
+  contrib:['Configured a 180-passenger transport in CATIA V5: wing planform, fuselage structural layout and control surface placement.','Checked structural sizing and aerodynamic performance against standard load cases, confirming positive margins on primary members.'],
+  steps:[['Configure','Wing planform, fuselage structural layout and control surfaces in CATIA V5.'],['Size','Structural sizing checked against standard load cases.'],['Evaluate','Aerodynamic performance assessed; positive margins on primary members.']],
+  figs:[],
+  tools:['CATIA V5','Structural sizing','Load case evaluation','Aerodynamic performance']},
+ {id:'cad-manufacturing',vis:'cad',bg:'bp',title:'Mechanical CAD Design and Manufacturing',ctx:'Sai Auto CAD Pvt. Ltd. · CAD Design Internship',
+  sum:'2D drawings and 3D models with full GD&T, released straight to shop-floor fabrication.',
+  kf:[['GD&T','Complete callouts'],['Stack-ups','Resolved before fabrication'],['Shop floor','Direct release']],
+  over:['Practical drafting and manufacturing work: drawings a fabricator can build from without coming back with questions.'],
+  contrib:['Produced 2D drawings and 3D models in SOLIDWORKS with complete GD&T callouts, released directly to shop-floor fabrication.','Resolved tolerance stack-up conflicts on assemblies before fabrication, preventing scrap and schedule loss.'],
+  steps:[['Model','3D mechanical models in SOLIDWORKS.'],['Detail','2D production drawings with complete GD&T callouts.'],['Check','Tolerance stack-up conflicts resolved before fabrication.'],['Release','Drawings released directly to shop-floor fabrication.']],
+  figs:[],
+  tools:['SOLIDWORKS','2D drafting','GD&T','Tolerance stack-up analysis','Production drawing release']}];
+const REAL={mosaic:'From my ME 7340 reports',wedge:'From my tech report',evcad:'Real CAD model from my thesis',fearl:'From my thesis, Fig. 6.4'};
+const ILL={uav:'Illustrative airfoil flow, not project data',fea:'Illustrative stress field (plate with hole), not thesis results',solver:'Illustrative Laplace field, not solver output',cone:'Illustrative Mach 2 shock pattern, not Fluent results',airliner:'Illustrative layout, not the CATIA model',cad:'Illustrative drawing, not project work',evtol:'Schematic material map, not CAD output'};
+
+/* ================= RENDER STATIC CONTENT ================= */
+$('loop').innerHTML=LOOP.map(l=>`<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${l[0]}"/></svg><span><b>${esc(l[1])}</b>${esc(l[2])}</span></div>`).join('');
+$('xp').innerHTML=XP.map(x=>`<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${x[0]}"/></svg><h4>${esc(x[1])}</h4><ul>${x[2].map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`).join('');
+$('tl').innerHTML=JOBS.map(j=>`<div class="job reveal"><div class="jh"><h3>${esc(j[0])}</h3><span class="when">${esc(j[2])}</span></div><div class="org">${esc(j[1])}</div><ul>${j[3].map(b=>`<li>${esc(b)}</li>`).join('')}</ul></div>`).join('');
+$('certs').innerHTML=CERTS.map(c=>`<div class="r"><div><b>${esc(c[0])}</b><span class="mute">${esc(c[1])}</span></div><span class="d">${esc(c[2])}</span></div>`).join('');
+$('cases').innerHTML=PROJ.filter(p=>p.home).map((p,i)=>`<section class="case ${p.bg}${i%2?' flip':''}" id="case-${p.id}"><div class="case-in">
+ <div class="case-vis unveil${REAL[p.vis]?'':' tilt'}"><div class="vis" data-vis="${p.vis}"></div><span class="illus${REAL[p.vis]?' real':''}">${esc(REAL[p.vis]||ILL[p.vis])}</span></div>
+ <div class="reveal"><span class="cx">${esc(p.ctx)}</span><h3>${esc(p.title)}</h3><p class="sum">${esc(p.sum)}</p>${p.team?`<span class="team">${esc(p.team)}</span>`:''}
+ <div class="kf">${p.kf.map(k=>`<div><b>${esc(k[0])}</b><span>${esc(k[1])}</span></div>`).join('')}</div>
+ <h4>My contribution</h4><ul>${p.contrib.slice(0,3).map(c=>`<li>${esc(c)}</li>`).join('')}</ul>
+ <h4>Software and methods</h4><div class="tags">${p.tools.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>
+ <div class="ctas" style="margin-top:28px"><a class="btn pri" href="#${p.id}">Explore the full project <span class="ar">→</span></a></div></div></div></section>`).join('');
+$('leg').innerHTML='<span>Wing structure: T800HB twill CFRP</span><span>Fuselage skin: T1100GC UD tape</span><span>Pylons, frames, nacelle, fittings: Al 7075-T6</span>';const _legOld=[['linear-gradient(135deg,#3a4f78,#1d2a45)','Skins: T800HB twill CFRP'],['#4fd1ff','Spar caps, longerons: T1100GC UD tape'],['#f3f6fa','Frames, joints, fittings: Al 7075-T6']].map(l=>`<span><i style="background:${l[0]}"></i>${esc(l[1])}</span>`).join('');
+
+/* ================= COLOUR MAP ================= */
+const ST=[[0,[22,32,110]],[.16,[40,90,220]],[.34,[30,190,235]],[.5,[60,225,150]],[.66,[205,230,60]],[.82,[250,150,40]],[1,[205,35,30]]];
+const cmap=t=>{t=Math.max(0,Math.min(1,t));for(let i=1;i<ST.length;i++){if(t<=ST[i][0]){const a=ST[i-1],b=ST[i],k=(t-a[0])/(b[0]-a[0]);return[0,1,2].map(j=>a[1][j]+(b[1][j]-a[1][j])*k)}}return ST[ST.length-1][1]};
+const setup=(cv,scale)=>{const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,scale||1.5);cv.width=Math.max(2,Math.round(r.width*d));cv.height=Math.max(2,Math.round(r.height*d));return{W:cv.width,H:cv.height,d,ctx:cv.getContext('2d')}};
+
+/* ================= eVTOL DRAWING ================= */
+const craft=(p,mode)=>{
+ const R=mode==='render',B=mode==='base';
+ const skin=R?`url(#${p}sk)`:B?'#8e9aad':`url(#${p}tw)`, wing=R?`url(#${p}wg)`:skin, str=R?'rgba(255,255,255,.35)':'rgba(220,232,255,.55)';
+ const rotor=(x,y,r,cls)=>`<g><circle cx="${x}" cy="${y}" r="${r}" fill="${R?`url(#${p}dk)`:'rgba(156,196,255,.06)'}" stroke="${R?'rgba(200,220,255,.35)':'rgba(156,196,255,.45)'}" stroke-dasharray="${R?'0':'6 6'}"/><g class="${R?'spin '+cls:''}"><rect x="${x-r+4}" y="${y-5}" width="${2*r-8}" height="10" rx="5" fill="${R?'rgba(225,235,250,.55)':'rgba(156,196,255,.35)'}"/><rect x="${x-5}" y="${y-r+4}" width="10" height="${2*r-8}" rx="5" fill="${R?'rgba(225,235,250,.4)':'rgba(156,196,255,.25)'}"/></g><circle cx="${x}" cy="${y}" r="11" fill="${R?`url(#${p}sk)`:'#c9d3e2'}"/></g>`;
+ const defs=`<defs>
+  <linearGradient id="${p}sk" x1="0" x2="1"><stop offset="0" stop-color="#5d6a80"/><stop offset=".28" stop-color="#e9eef5"/><stop offset=".5" stop-color="#aab5c6"/><stop offset=".72" stop-color="#f6f8fb"/><stop offset="1" stop-color="#55627a"/></linearGradient>
+  <linearGradient id="${p}wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2f5f9"/><stop offset=".55" stop-color="#b3bdcc"/><stop offset="1" stop-color="#6c7890"/></linearGradient>
+  <linearGradient id="${p}gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9cc4ff"/><stop offset=".35" stop-color="#1b3a7a"/><stop offset="1" stop-color="#060d20"/></linearGradient>
+  <radialGradient id="${p}dk"><stop offset="0" stop-color="rgba(200,220,255,.05)"/><stop offset=".82" stop-color="rgba(160,195,255,.16)"/><stop offset="1" stop-color="rgba(200,220,255,.32)"/></radialGradient>
+  ${[["r","255,70,90"],["g","70,255,160"],["b","150,195,255"]].map(c=>`<radialGradient id="${p}g${c[0]}"><stop offset="0" stop-color="#fff"/><stop offset=".25" stop-color="rgb(${c[1]})"/><stop offset="1" stop-color="rgba(${c[1]},0)"/></radialGradient>`).join("")}
+  <pattern id="${p}tw" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#22314f"/><rect width="5" height="5" fill="#3a4f78"/><rect x="5" y="5" width="5" height="5" fill="#3a4f78"/></pattern></defs>`;
+ const fus='M500 86C542 92 550 170 550 250L541 520C537 572 521 602 500 614C479 602 463 572 459 520L450 250C450 170 458 92 500 86Z';
+ const wingP='M450 292L864 306L864 348L450 368ZM550 292L136 306L136 348L550 368Z';
+ const ud=B?'#a9b4c5':'#4fd1ff', al=B?'#c2cbd8':'#f3f6fa', w=B?4:6;
+ const inner=R?`<path d="M500 140V600M470 200H530M466 260H534M464 400H536M466 480H534" stroke="${str}" stroke-width="1.2" fill="none"/>
+   <ellipse cx="500" cy="186" rx="30" ry="62" fill="url(#${p}gl)" stroke="rgba(255,255,255,.5)"/>
+   <path d="M150 312L850 326" stroke="rgba(255,255,255,.45)" stroke-width="1.5"/>
+   <circle cx="864" cy="352" r="26" fill="url(#${p}gg)" class="blink"/><circle cx="136" cy="352" r="26" fill="url(#${p}gr)" class="blink"/><circle cx="500" cy="614" r="22" fill="url(#${p}gb)"/>`
+  :`<path d="M150 318H850M150 338H850" stroke="${ud}" stroke-width="${w}" fill="none"/>
+   <path d="M474 130V590M526 130V590M320 150V575M680 150V575" stroke="${ud}" stroke-width="${w-1}" fill="none"/>
+   <path d="M462 210H538M458 270H542M458 400H542M462 470H538M466 540H534" stroke="${al}" stroke-width="5" fill="none"/>
+   ${[[450,304],[550,304],[450,356],[550,356],[320,312],[320,344],[680,312],[680,344],[136,327],[864,327],[320,566],[680,566]].map(c=>`<rect x="${c[0]-9}" y="${c[1]-9}" width="18" height="18" rx="3" fill="${al}"/>`).join('')}
+   <rect x="478" y="420" width="44" height="26" rx="5" fill="${al}"/>`;
+ const P=R?'transform="translate(560 330) scale(1 .56) rotate(-30) translate(-500 -350)"':'';
+ const solid=`<path d="${wingP}"/><rect x="311" y="140" width="18" height="440" rx="9"/><rect x="671" y="140" width="18" height="440" rx="9"/><rect x="848" y="238" width="32" height="132" rx="15"/><rect x="120" y="238" width="32" height="132" rx="15"/><path d="${fus}"/>`;
+ const ext=R?`<g transform="translate(0 22)" fill="#0a1430"><g ${P}>${solid}</g></g><g transform="translate(0 11)" fill="#2a3a5c"><g ${P}>${solid}</g></g>`:'';
+ return `<svg viewBox="${R?'-60 0 1240 700':'0 0 1000 700'}" aria-hidden="true">${defs}${ext}<g ${P}>
+  <path d="${wingP}" fill="${wing}" stroke="${str}"/>
+  <rect x="311" y="140" width="18" height="440" rx="9" fill="${skin}" stroke="${str}"/><rect x="671" y="140" width="18" height="440" rx="9" fill="${skin}" stroke="${str}"/>
+  <path d="M329 560L500 548L671 560L671 588L500 598L329 588Z" fill="${wing}" stroke="${str}"/>
+  <path d="M320 560L292 610M680 560L708 610" stroke="${R?'#c9d3e2':al}" stroke-width="7" stroke-linecap="round"/>
+  <rect x="848" y="238" width="32" height="132" rx="15" fill="${skin}" stroke="${str}"/><rect x="120" y="238" width="32" height="132" rx="15" fill="${skin}" stroke="${str}"/>
+  <path d="${fus}" fill="${skin}" stroke="${str}"/>
+  ${inner}
+  ${rotor(320,190,78,'')}${rotor(680,190,78,'r')}${rotor(320,478,78,'r')}${rotor(680,478,78,'')}${rotor(864,232,92,'')}${rotor(136,232,92,'r')}
+ </g></svg>`};
+$('heroCraft').innerHTML=craft('h','render');
+
+/* ================= CANVAS VISUALS ================= */
+const V={};
+V.fea=cv=>{const{W,H,ctx}=setup(cv);const img=ctx.createImageData(W,H),D=img.data;
+ const cx=W*.5,cy=H*.5,a=Math.min(W,H)*.16,px=W*.08,py=H*.16,rr=H*.06;
+ for(let j=0;j<H;j++)for(let i=0;i<W;i++){const k=(j*W+i)*4;
+  const ox=Math.max(px+rr-i,0,i-(W-px-rr)),oy=Math.max(py+rr-j,0,j-(H-py-rr));
+  const inPlate=i>px&&i<W-px&&j>py&&j<H-py&&(ox*ox+oy*oy<=rr*rr||ox===0||oy===0);
+  const x=i-cx,y=j-cy,r2=x*x+y*y;
+  if(!inPlate||r2<a*a){D[k+3]=0;continue}
+  const r=Math.sqrt(r2),q=a*a/r2,c2=(x*x-y*y)/r2,s2=2*x*y/r2;
+  const sr=.5*(1-q)+.5*(1-4*q+3*q*q)*c2,st=.5*(1+q)-.5*(1+3*q*q)*c2,tr=-.5*(1+2*q-3*q*q)*s2;
+  const vm=Math.sqrt(sr*sr-sr*st+st*st+3*tr*tr);
+  const lv=Math.floor(Math.min(vm/3,1)*14)/14;const c=cmap(lv*.98+.01);
+  D[k]=c[0];D[k+1]=c[1];D[k+2]=c[2];D[k+3]=255}
+ ctx.putImageData(img,0,0);
+ ctx.save();ctx.globalCompositeOperation='source-atop';ctx.strokeStyle='rgba(0,0,0,.22)';ctx.lineWidth=1;const g=Math.max(14,W/48);
+ ctx.beginPath();for(let x=0;x<W+H;x+=g){ctx.moveTo(x,0);ctx.lineTo(x-H,H)}for(let x=0;x<W;x+=g){ctx.moveTo(x,0);ctx.lineTo(x,H)}for(let y=0;y<H;y+=g){ctx.moveTo(0,y);ctx.lineTo(W,y)}ctx.stroke();ctx.restore();
+ ctx.strokeStyle='rgba(255,255,255,.85)';ctx.lineWidth=2;ctx.beginPath();ctx.arc(cx,cy,a,0,7);ctx.stroke();
+ ctx.fillStyle='rgba(230,240,255,.9)';const ar=(x0,dir)=>{for(let k=0;k<5;k++){const y=py+(H-2*py)*(k+.5)/5;ctx.beginPath();ctx.moveTo(x0,y);ctx.lineTo(x0+dir*W*.05,y);ctx.lineTo(x0+dir*W*.05,y-5);ctx.lineTo(x0+dir*W*.065,y);ctx.lineTo(x0+dir*W*.05,y+5);ctx.lineTo(x0+dir*W*.05,y);ctx.strokeStyle='rgba(230,240,255,.9)';ctx.lineWidth=2;ctx.stroke()}};
+ ar(px-2,-1);ar(W-px+2,1);
+ const bw=W*.32,bx=W-px-bw,by=py*.5;const gr=ctx.createLinearGradient(bx,0,bx+bw,0);ST.forEach(s=>gr.addColorStop(s[0],`rgb(${s[1]})`));ctx.fillStyle=gr;ctx.fillRect(bx,by,bw,Math.max(8,H*.018));
+ ctx.fillStyle='#d3dae5';ctx.font=`${Math.max(11,H*.028)}px Inter`;ctx.textAlign='left';ctx.fillText('low',bx,by-6);ctx.textAlign='right';ctx.fillText('high',bx+bw,by-6);ctx.textAlign='left';ctx.fillText('von Mises stress, peak 3× at hole edge',px,by+6)};
+V.solver=cv=>{const{W,H,ctx}=setup(cv,1.25);const img=ctx.createImageData(W,H),D=img.data,A=W/H,U=new Float32Array(W*H);
+ for(let j=0;j<H;j++){const y=1-j/H;for(let i=0;i<W;i++){const x=i/H;let u=0;for(let n=1;n<40;n+=2){const kn=n*Math.PI/A;u+=4/(n*Math.PI)*Math.sin(kn*x)*Math.exp(kn*(y-1))*(1-Math.exp(-2*kn*y))/(1-Math.exp(-2*kn))}U[j*W+i]=u}}
+ const L=16;for(let j=0;j<H;j++)for(let i=0;i<W;i++){const p=j*W+i,k=p*4,b=Math.floor(Math.min(U[p],.999)*L),c=cmap(b/(L-1));const edge=(i>0&&Math.floor(Math.min(U[p-1],.999)*L)!==b)||(j>0&&Math.floor(Math.min(U[p-W],.999)*L)!==b);const f=edge?.55:1;D[k]=c[0]*f;D[k+1]=c[1]*f;D[k+2]=c[2]*f;D[k+3]=255}
+ ctx.putImageData(img,0,0);ctx.strokeStyle='rgba(255,255,255,.12)';ctx.lineWidth=1;const g=Math.max(12,H/26);ctx.beginPath();for(let x=0;x<W;x+=g){ctx.moveTo(x,0);ctx.lineTo(x,H)}for(let y=0;y<H;y+=g){ctx.moveTo(0,y);ctx.lineTo(W,y)}ctx.stroke();
+ ctx.fillStyle='rgba(5,10,21,.7)';const fs=Math.max(12,H*.03);ctx.font=`600 ${fs}px Inter`;const lab=(t,x,y)=>{const w=ctx.measureText(t).width+16;ctx.fillStyle='rgba(5,10,21,.72)';ctx.fillRect(x-w/2,y-fs,w,fs*1.6);ctx.fillStyle='#fff';ctx.textAlign='center';ctx.fillText(t,x,y+fs*.25)};
+ lab('u = 1',W/2,fs*1.6);lab('u = 0',W/2,H-fs*1.2);lab('∇²u = 0',W*.5,H*.5)};
+V.cone=cv=>{const{W,H,ctx}=setup(cv,1.25);const img=ctx.createImageData(W,H),D=img.data,ay=H*.56,tip=W*.16,Ln=W*.36,R0=H*.16,tb=Math.tan(33*Math.PI/180);
+ const rad=x=>{if(x<tip)return -1;const t=(x-tip)/Ln;return t<1?R0*(1-(1-t)*(1-t)):R0};
+ for(let j=0;j<H;j++)for(let i=0;i<W;i++){const k=(j*W+i)*4,dy=Math.abs(j-ay),rb=rad(i);let p;
+  if(rb>=0&&dy<=rb){D[k+3]=0;continue}
+  const sd=(i-tip)*tb;
+  if(i>tip&&dy<sd){const t=(i-tip)/Ln,e=Math.exp(-t*1.4),s=(dy-rb)/(sd-rb+1e-6);p=.42+.5*e*(1-.35*s);if(t>1)p-=.18*Math.min(1,(t-1)*1.5)*(1-s)}
+  else p=.16+.02*Math.sin(i*.02+j*.03);
+  const c=cmap(p);D[k]=c[0];D[k+1]=c[1];D[k+2]=c[2];D[k+3]=255}
+ ctx.putImageData(img,0,0);
+ const gr=ctx.createLinearGradient(0,ay-R0,0,ay+R0);gr.addColorStop(0,'#f4f7fb');gr.addColorStop(.45,'#9aa6b8');gr.addColorStop(.55,'#c9d2df');gr.addColorStop(1,'#4b5870');
+ ctx.fillStyle=gr;ctx.beginPath();ctx.moveTo(tip,ay);for(let x=tip;x<=W+2;x+=2)ctx.lineTo(x,ay-rad(x));for(let x=W+2;x>=tip;x-=2)ctx.lineTo(x,ay+rad(x));ctx.closePath();ctx.fill();
+ ctx.strokeStyle='rgba(255,255,255,.9)';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(tip,ay);ctx.lineTo(W,ay-(W-tip)*tb);ctx.moveTo(tip,ay);ctx.lineTo(W,ay+(W-tip)*tb);ctx.stroke();
+ ctx.strokeStyle='rgba(255,255,255,.25)';ctx.lineWidth=1;for(let k=1;k<6;k++){const x0=tip+Ln*(.7+k*.12);ctx.beginPath();ctx.moveTo(x0,ay-rad(x0));ctx.lineTo(x0+H*.35,ay-rad(x0)-H*.5);ctx.stroke()}
+ const fs=Math.max(12,H*.034);ctx.font=`700 ${fs}px Inter`;ctx.fillStyle='#fff';ctx.textAlign='left';ctx.fillText('M∞ = 2',W*.03,ay-H*.08);ctx.strokeStyle='#fff';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(W*.03,ay-H*.04);ctx.lineTo(W*.12,ay-H*.04);ctx.lineTo(W*.11,ay-H*.055);ctx.moveTo(W*.12,ay-H*.04);ctx.lineTo(W*.11,ay-H*.025);ctx.stroke();
+ ctx.font=`500 ${fs*.85}px Inter`;ctx.fillStyle='rgba(255,255,255,.9)';ctx.fillText('oblique shock',W*.56,Math.max(fs*1.4,ay-(W*.56-tip)*tb-10))};
+V.uav=cv=>{const{W,H,ctx,d}=setup(cv,1.25);const C=W*.5,x0=W*.25,y0=H*.52;
+ const yt=x=>x<0||x>1?0:.6*(.2969*Math.sqrt(x)-.126*x-.3516*x*x+.2843*x**3-.1015*x**4);
+ const yc=x=>x<0||x>1?0:(x<.4?.02/.16*(.8*x-x*x):.02/.36*(.2+.8*x-x*x));
+ const T=x=>Math.max(yt(x)+Math.abs(yc(x)),.085*Math.exp(-(((x-.32)/.62)**2)));
+ const img=ctx.createImageData(W,H),Dd=img.data;
+ for(let j=0;j<H;j++)for(let i=0;i<W;i++){const k=(j*W+i)*4,x=(i-x0)/C,y=(y0-j)/C;const inside=x>=0&&x<=1&&y<yc(x)+yt(x)&&y>yc(x)-yt(x);if(inside){Dd[k+3]=0;continue}
+  const dl=x*x+y*y,st=Math.exp(-dl/.006);const xc=Math.min(1,Math.max(0,x));const up=y>yc(xc);const ds=Math.abs(y-(up?yc(xc)+yt(xc):yc(xc)-yt(xc)));const inr=x>-.05&&x<1.05?1:Math.exp(-(((x<0?x+.05:x-1.05)/.12)**2));
+  let p=.3+.62*st-(up?.3:.06)*Math.exp(-ds/.16)*Math.pow(1-xc,.6)*inr+(up?0:.14)*Math.exp(-ds/.1)*inr;
+  const c=cmap(p);Dd[k]=c[0]*.85;Dd[k+1]=c[1]*.85;Dd[k+2]=c[2]*.9;Dd[k+3]=255}
+ const base=img;const lines=[];for(let n=-9;n<=9;n++){if(!n)continue;const s=Math.sign(n),y0c=s*(.035+Math.abs(n)*Math.abs(n)*.0045+Math.abs(n)*.02);const pts=[];for(let x=-.6;x<=1.7;x+=.01){const yy=y0c+s*T(x)*Math.exp(-(Math.abs(y0c)-.035)/.28)+yc(Math.min(1,Math.max(0,x)))*Math.exp(-Math.abs(y0c)/.4);pts.push([x0+x*C,y0-yy*C])}lines.push({pts,s,amp:Math.exp(-(Math.abs(y0c)-.035)/.28)})}
+ const parts=[];for(let k=0;k<160;k++)parts.push({l:k%lines.length,t:Math.random()});
+ const af=()=>{ctx.beginPath();for(let x=0;x<=1.0001;x+=.01)ctx.lineTo(x0+x*C,y0-(yc(x)+yt(x))*C);for(let x=1;x>=-.0001;x-=.01)ctx.lineTo(x0+x*C,y0-(yc(x)-yt(x))*C);ctx.closePath()};
+ const frame=()=>{ctx.putImageData(base,0,0);ctx.strokeStyle='rgba(255,255,255,.38)';ctx.lineWidth=1.2*d;lines.forEach(L=>{ctx.beginPath();L.pts.forEach((p,i)=>i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1]));ctx.stroke()});
+  const gr=ctx.createLinearGradient(0,y0-.08*C,0,y0+.06*C);gr.addColorStop(0,'#f4f7fb');gr.addColorStop(.5,'#a4afc0');gr.addColorStop(1,'#4b5870');ctx.fillStyle=gr;af();ctx.fill();
+  ctx.fillStyle='#fff';parts.forEach(P=>{const L=lines[P.l],n=L.pts.length,idx=Math.min(n-1,Math.floor(P.t*(n-1))),p=L.pts[idx];ctx.globalAlpha=.85;ctx.beginPath();ctx.arc(p[0],p[1],1.8*d,0,7);ctx.fill();const xx=-.6+P.t*2.3;P.t+=.0022*(1+(L.s>0?1.1:.5)*L.amp*Math.exp(-(((xx-.3)/.5)**2)));if(P.t>1)P.t=0});ctx.globalAlpha=1;
+  const fs=Math.max(12,H*.032);ctx.font=`600 ${fs}px Inter`;ctx.fillStyle='#fff';ctx.textAlign='left';ctx.fillText('Pressure field and streamlines',W*.04,fs*1.8)};
+ return frame};
+const svgVis={
+ airliner:()=>`<svg viewBox="0 0 1000 690" preserveAspectRatio="xMidYMid meet" aria-hidden="true" style="background:#0b2452">
+  <defs><pattern id="gA" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(170,200,255,.09)"/></pattern><pattern id="hA" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" stroke="#4fd1ff" stroke-width="1.4"/></pattern></defs>
+  <rect width="1000" height="690" fill="url(#gA)"/>
+  <g fill="rgba(156,196,255,.08)" stroke="#dbe6ff" stroke-width="1.6">
+   <path d="M500 60C514 64 520 90 521 130L523 560L560 610L560 624L500 614L440 624L440 610L477 560L479 130C480 90 486 64 500 60Z"/>
+   <path d="M521 300L840 420L846 444L523 392ZM479 300L160 420L154 444L477 392Z"/>
+   <path d="M523 548L640 590L640 604L523 590ZM477 548L360 590L360 604L477 590Z"/>
+   <rect x="618" y="336" width="26" height="70" rx="12"/><rect x="356" y="336" width="26" height="70" rx="12"/></g>
+  <path d="M760 409L838 438L842 448L766 427ZM240 409L162 438L158 448L234 427Z" fill="url(#hA)" stroke="#4fd1ff"/>
+  <path d="M560 380L742 425L736 440L560 400ZM440 380L258 425L264 440L440 400Z" fill="none" stroke="#9cc4ff" stroke-dasharray="5 4"/>
+  <path d="M492 140V560M508 140V560" stroke="rgba(219,230,255,.35)"/>
+  ${Array.from({length:14},(_,k)=>`<path d="M481 ${150+k*30}H519" stroke="rgba(219,230,255,.35)"/>`).join('')}
+  <g stroke="#9cc4ff" fill="none" stroke-width="1"><path d="M154 650H846M154 640V660M846 640V660M70 60V614M60 60H80M60 614H80"/></g>
+  <g fill="#dbe6ff" font-family="Inter" font-size="16"><text x="470" y="676">Wing span</text><text x="30" y="350" transform="rotate(-90 40 345)">Fuselage length</text>
+  <text x="770" y="390" fill="#4fd1ff">Aileron</text><text x="600" y="470" fill="#9cc4ff">Flaps</text><text x="660" y="330">Engine</text><text x="580" y="640">Horizontal tail</text><text x="560" y="230">Frames and stringers</text></g></svg>`,
+ cad:()=>`<svg viewBox="0 0 640 420" aria-hidden="true" style="background:#0b2452">
+  <defs><pattern id="gC" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="rgba(170,200,255,.09)"/></pattern></defs><rect width="640" height="420" fill="url(#gC)"/>
+  <g fill="none" stroke="#e6eeff" stroke-width="1.8"><rect x="70" y="80" width="260" height="180" rx="10"/><circle cx="200" cy="170" r="44"/><circle cx="200" cy="170" r="28"/><circle cx="105" cy="115" r="10"/><circle cx="295" cy="115" r="10"/><circle cx="105" cy="225" r="10"/><circle cx="295" cy="225" r="10"/><rect x="400" y="80" width="30" height="180"/><rect x="430" y="126" width="34" height="88"/></g>
+  <path d="M56 170H344M200 62V278M390 170H480" stroke="#9cc4ff" stroke-dasharray="14 3 3 3" fill="none"/>
+  <path d="M400 142H464M400 198H464" stroke="#9cc4ff" stroke-dasharray="5 3"/>
+  <g stroke="#9cc4ff" fill="none"><path d="M70 264V302M330 264V302M70 294H330M66 80H30M66 260H30M38 80V260"/><path d="M295 115L346 74H392M231 139L262 46H312"/><rect x="150" y="326" width="150" height="24"/><path d="M178 326V350M246 326V350M273 326V350M200 326V214"/></g>
+  <g fill="#e6eeff" font-family="Inter" font-size="12"><text x="186" y="289">160</text><text x="14" y="176">110</text><text x="350" y="68">4× ⌀10 THRU</text><text x="266" y="40">⌀56 ⌴ ⌀88 ↧4</text><text x="158" y="343">⌖</text><text x="184" y="343">⌀0.05 Ⓜ</text><text x="255" y="343">A</text><text x="282" y="343">B</text></g>
+  <g transform="translate(470 318)"><rect width="156" height="86" fill="rgba(5,15,40,.5)" stroke="#9cc4ff"/><path d="M0 30H156M0 58H156M78 58V86" stroke="#9cc4ff"/><g fill="#e6eeff" font-family="Inter" font-size="11.5"><text x="8" y="20">FLANGED PLATE</text><text x="8" y="48">ILLUSTRATIVE ONLY</text><text x="8" y="76">SCALE 1:2</text><text x="86" y="76">UNIT mm</text></g></g></svg>`,
+ evtol:()=>craft('m',evMode)};
+let evMode='hybrid';
+svgVis.evcad=()=>`<div style="position:absolute;inset:0;background:linear-gradient(180deg,#eef1f6,#d9dee7);display:grid;place-items:center"><img src="img/ev_cad_iso.webp" alt="SOLIDWORKS model of the LPC/TR eVTOL airframe" style="width:96%;height:96%;object-fit:contain"></div>`;
+svgVis.fearl=()=>`<div style="position:absolute;inset:0;background:#fff;display:grid;place-items:center"><img src="img/ev_c1_stress.webp" alt="Von Mises stress plot, Configuration 1" style="width:100%;height:100%;object-fit:contain"></div>`;
+svgVis.evBanner=()=>`<div class="wb"><div class="plate" style="background:#e9edf3"><img src="img/ev_cad_iso.webp" alt="SOLIDWORKS model of the LPC/TR eVTOL airframe"></div></div>`;
+svgVis.feaBanner=()=>`<div class="wb"><div class="plate"><img src="img/ev_c1_stress.webp" alt="Von Mises stress plot, Configuration 1"></div></div>`;
+svgVis.mosaic=()=>`<div class="mosaic">${['p3_sor_vs_exact','tube_lax_vs_sw','p4_shock_compare','p1_compare'].map(n=>`<div><img src="img/${n}.webp" alt="" loading="lazy"></div>`).join('')}</div>`;
+svgVis.wedge=()=>`<div class="cmp" style="--p:50%"><img src="img/wedge_lax_mach.webp" alt="Lax–Friedrichs Mach number contour"><img class="top" src="img/wedge_sw_mach.webp" alt="Steger–Warming Mach number contour"><span class="lab l">Steger–Warming</span><span class="lab r">Lax–Friedrichs</span><div class="hnd"></div><input type="range" min="0" max="100" value="50" aria-label="Compare Steger–Warming and Lax–Friedrichs Mach contours"></div>`;
+svgVis.wedgeBanner=()=>`<div class="wb"><div class="plate"><img src="img/wedge_sw_mach.webp" alt="Steger–Warming Mach number contour, Mach 2 wedge"></div></div>`;
+document.addEventListener('input',e=>{const c=e.target.closest&&e.target.closest('.cmp');if(c)c.style.setProperty('--p',e.target.value+'%')});
+
+/* mount visuals; canvases draw when near view, animate only while visible */
+const anim=new Map();
+const draw=el=>{const k=el.dataset.vis;if(svgVis[k]){el.innerHTML=svgVis[k]();return}
+ let cv=el.querySelector('canvas');if(!cv){cv=document.createElement('canvas');el.appendChild(cv)}
+ const f=V[k]&&V[k](cv);if(typeof f==='function'){anim.set(el,f);f()}};
+const loop=()=>{anim.forEach((f,el)=>{if(el._on&&!RM)f()});requestAnimationFrame(loop)};requestAnimationFrame(loop);
+const visIO=new IntersectionObserver(es=>es.forEach(e=>{const el=e.target;el._on=e.isIntersecting;if(e.isIntersecting&&!el._drawn){el._drawn=1;draw(el)}}),{rootMargin:'300px'});
+const visRO=new ResizeObserver(es=>es.forEach(e=>{const el=e.target;if(!el._drawn)return;clearTimeout(el._t);el._t=setTimeout(()=>{if(!svgVis[el.dataset.vis])draw(el)},180)}));
+const revIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');revIO.unobserve(e.target)}}),{threshold:.12});
+const mount=root=>{root.querySelectorAll('[data-vis]').forEach(el=>{visIO.observe(el);visRO.observe(el)});
+ root.querySelectorAll('.reveal,.unveil').forEach(el=>RM?el.classList.add('in'):revIO.observe(el));
+ root.querySelectorAll('.tilt').forEach(el=>{if(RM||!matchMedia('(hover:hover)').matches)return;el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();el.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*6+'deg');el.style.setProperty('--rx',(.5-(e.clientY-r.top)/r.height)*6+'deg')});el.addEventListener('pointerleave',()=>{el.style.setProperty('--rx','0deg');el.style.setProperty('--ry','0deg')})})};
+mount(document);
+
+/* eVTOL toggle */
+const EVM={base:[2892,'about 2,892 kg','All-aluminum baseline: over budget, eliminated'],c2:[2184.11,'2,184.11 kg','Config 2: UD wing, twill fuselage skin'],hybrid:[1847.01,'1,847.01 kg','Selected: twill wing, UD fuselage skin, Al 7075-T6 fittings']};
+const setEv=m=>{const e=EVM[m];$('massv').textContent=e[1];$('massn').textContent=e[2];$('mfill').style.width=(e[0]/3100*100).toFixed(1)+'%';$('mfill').classList.toggle('base',m!=='hybrid');[['bBase','base'],['bC2','c2'],['bHyb','hybrid']].forEach(b=>$(b[0]).setAttribute('aria-pressed',b[1]===m));$('leg').style.opacity=m==='hybrid'?1:.4};
+$('bBase').addEventListener('click',()=>setEv('base'));$('bC2').addEventListener('click',()=>setEv('c2'));$('bHyb').addEventListener('click',()=>setEv('hybrid'));
+
+/* nav + parallax */
+const nav=$('nav'),par=[...document.querySelectorAll('[data-par]')];
+let tick=0;const onScroll=()=>{if(tick)return;tick=requestAnimationFrame(()=>{tick=0;const y=scrollY;nav.classList.toggle('solid',y>40||document.body.classList.contains('pv'));if(!RM&&y<innerHeight*1.2)par.forEach(e=>e.style.transform=`translate3d(0,${y*e.dataset.par}px,0)`)})};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const links=[...document.querySelectorAll('.nav nav a')];
+const secIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+['about','expertise','projects','experience','education','contact'].forEach(id=>secIO.observe($(id)));
+
+/* project pages */
+const evExtra=p=>`<section class="sec reveal"><h2>Structural mass against the take-off budget</h2><p class="mute">The structure has to leave room for propulsion, batteries, payload and avionics inside the inherited 2,968 kg MTOW (dashed line). Configuration 1 leaves 1,120.99 kg of systems-mass margin.</p>
+ <div class="bars">${p.mass.map(b=>`<div class="brow"><span>${esc(b[0])}</span><div class="track"><div class="fill ${b[2]}" style="width:${(b[1]/3100*100).toFixed(1)}%"></div><div class="mline" style="left:${(2968/3100*100).toFixed(1)}%"></div></div><span class="v">${b[1].toLocaleString('en-US',{minimumFractionDigits:b[1]%1?2:0})} kg</span></div>`).join('')}</div></section>
+ <section class="sec reveal"><h2>Where each material went</h2><p class="mute">Final assignment of the down-selected Configuration 1.</p><div class="tbl"><table><thead><tr><th>Structure</th><th>Material</th><th>Why</th></tr></thead><tbody>${MATS.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>
+ <section class="sec reveal two"><div><h2>CFD mesh refinement</h2><div class="bars">${[['Initial mesh',97859,''],['Refined mesh',791533,'win']].map(b=>`<div class="brow"><span>${b[0]}</span><div class="track"><div class="fill ${b[2]}" style="width:${(b[1]/791533*100).toFixed(1)}%"></div></div><span class="v">${b[1].toLocaleString('en-US')} cells</span></div>`).join('')}</div><p class="mute" style="margin-top:12px">The refined mesh converged at iteration 384 (2.08 mesh travels, 32 min 46 s on 20 cores) and was used for every result below.</p></div>
+ <div><h2>Flow across the envelope</h2><div class="tbl"><table><thead><tr><th>V∞ (m/s)</th><th>Peak local velocity</th><th>Overshoot</th></tr></thead><tbody><tr><td>50</td><td>69.94 m/s</td><td>1.40</td></tr><tr><td>60</td><td>72.45 m/s</td><td>1.21</td></tr><tr><td>67</td><td>89.01 m/s</td><td>1.33</td></tr></tbody></table></div><p class="mute" style="margin-top:12px">Peak Mach number 0.260 at 67 m/s, so the flow stays incompressible. Thesis Table 5.2.</p></div></section>
+ <section class="sec reveal"><h2>Structural validation</h2><p class="mute">The FEA comparison of the two hybrid configurations has its own page.</p><a class="btn pri" href="#structural-fea" style="margin-top:8px">See the FEA and down-select <span class="ar">→</span></a></section>
+ ${p.gal.map(g=>`<section class="sec reveal"><h2>${esc(g.t)}</h2><div class="gal lead">${g.figs.map(plate).join('')}</div></section>`).join('')}`;
+const feaExtra=p=>`<section class="sec reveal"><h2>Configuration 1 vs. Configuration 2</h2><p class="mute">Same geometry, mesh and loading; only the CFRP assignment between wing and fuselage skin is swapped. Stress is tied within the 2.4% mesh uncertainty because the Al 7075-T6 pylon limits both; strain, displacement and mass all favor Configuration 1.</p>
+ <div class="gal" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">${[{s:'img/ev_c1_disp.webp',t:'Configuration 1: twill wing, UD fuselage',c:'Peak displacement 31.16 mm (shown at 42.69×)',src:'Thesis, Fig. 6.6'},{s:'img/ev_c2_disp.webp',t:'Configuration 2: UD wing, twill fuselage',c:'Peak displacement 44.93 mm (shown at 29.60×)',src:'Thesis, Fig. 6.10'}].map(plate).join('')}</div>
+ <div class="tbl" style="margin-top:26px"><table><thead><tr><th>Quantity</th><th>Config 1 (selected)</th><th>Config 2</th><th>Difference</th></tr></thead><tbody>${p.t69.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="mute" style="font-size:13px;margin-top:8px">Thesis Table 6.9. Differences are a Configuration 2 penalty relative to Configuration 1.</p></section>
+ <section class="sec reveal"><h2>Configuration 2 results</h2><div class="gal">${[{s:'img/ev_c2_stress.webp',t:'Von Mises stress, Configuration 2',c:'Peak 258.8 MPa',src:'Thesis, Fig. 6.8'},{s:'img/ev_c2_strain.webp',t:'Equivalent strain, Configuration 2',c:'Peak 2.268 × 10⁻³',src:'Thesis, Fig. 6.9'}].map(plate).join('')}</div></section>
+ ${p.gal.map(g=>`<section class="sec reveal"><h2>${esc(g.t)}</h2><div class="gal lead">${g.figs.map(plate).join('')}</div></section>`).join('')}`;
+const plate=(f,gi)=>`<figure><button type="button" class="plate" data-lb="${esc(f.s)}" data-cap="${esc(f.t)}" data-src="${esc(f.src||'')}"><img src="${esc(f.s)}" alt="${esc(f.t)}" loading="lazy"></button><figcaption>${esc(f.t)}${f.c?' · '+esc(f.c):''}<small>Source: ${esc(f.src)}</small></figcaption></figure>`;
+const wedgeExtra=p=>`<section class="sec reveal"><h2>Lax–Friedrichs vs. Steger–Warming</h2><p class="mute">Same grid, same CFL, same Mach 2 wedge: drag to compare the converged Mach number fields. From tech report Figs. 6 and 7.</p>
+ <div class="case-vis" style="margin-top:20px;max-width:900px"><div class="vis wfeat" style="aspect-ratio:1100/934">${svgVis.wedge()}</div></div></section>
+ <section class="sec reveal two"><div><h2>Flow conditions</h2><div class="tbl"><table><tbody>${p.setup.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}</tbody></table></div></div>
+ <div><h2>Accuracy against theory</h2><div class="acc" style="margin-top:18px"><div class="a"><span>Shock angle β, SW vs. analytical</span><b>0.51%</b><i style="--w:51%"></i></div><div class="a"><span>Wall Cp, both schemes</span><b>≤ 0.12%</b><i style="--w:12%"></i></div><div class="a"><span>Wave-drag Cd, both schemes</span><b>0.05%</b><i style="--w:5%"></i></div><div class="a"><span>Post-shock Mach M₂, SW</span><b>0.29%</b><i style="--w:29%"></i></div></div>
+ <div class="vs" style="margin-top:22px"><div><b>2–3 cells</b><span>Shock width, SW</span></div><div><b>6–8 cells</b><span>Shock width, Lax</span></div><div><b>1,657</b><span>Iterations, SW</span></div><div><b>2,483</b><span>Iterations, Lax</span></div></div></div></section>
+ <section class="sec reveal"><h2>Results vs. analytical oblique-shock solution</h2><p class="mute">Tech report Table 5, at M∞ = 2.0, θw = 15°, 85,000 ft.</p><div class="tbl"><table><thead><tr><th>Quantity</th><th>Lax</th><th>SW</th><th>Analytical</th></tr></thead><tbody>${p.t5.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>
+ ${p.gal.map(g=>`<section class="sec reveal"><h2>${esc(g.t)}</h2><div class="gal lead">${g.figs.map(plate).join('')}</div></section>`).join('')}`;
+const studiesHTML=p=>`<div class="jump">${p.studies.map((st,k)=>`<a href="#cfd-solvers" data-go="st${k}">${esc(st.doc)}: ${esc(st.t.split(':')[0])}</a>`).join('')}</div>${p.studies.map((st,k)=>`<section class="study reveal" id="st${k}"><div class="hd"><h3>${esc(st.t)}</h3><span class="mute" style="font-size:14px">${esc(st.doc)} · ${esc(st.team)}</span></div>
+ <p class="lede" style="margin-top:12px">${esc(st.sum)}</p><div class="rk">${st.res.map(r=>`<div><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div>`).join('')}</div>
+ ${st.note?`<p class="note">${esc(st.note)}</p>`:''}
+ ${st.table?`<div class="tbl"><table><thead><tr>${st.table.h.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${st.table.r.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="mute" style="font-size:13px;margin-top:8px">From Table 2 of the Project 5 report.</p>`:''}
+ <div class="gal lead">${st.figs.map(plate).join('')}</div></section>`).join('')}`;
+let lbList=[],lbI=0;
+const lbShow=()=>{const f=lbList[lbI];$('lbImg').src=f.dataset.lb;$('lbImg').alt=f.dataset.cap;$('lbCap').innerHTML=`${esc(f.dataset.cap)}<small>${esc(f.dataset.src)} · ${lbI+1} of ${lbList.length}</small>`};
+document.addEventListener('click',e=>{const b=e.target.closest('.plate');if(b){lbList=[...b.closest('main').querySelectorAll('.plate')];lbI=lbList.indexOf(b);lbShow();$('lb').classList.add('on');$('lbX').focus();return}
+ const g=e.target.closest('[data-go]');if(g){e.preventDefault();$(g.dataset.go).scrollIntoView({behavior:RM?'auto':'smooth'})}});
+const lbClose=()=>{$('lb').classList.remove('on')};
+const lbStep=d=>{lbI=(lbI+d+lbList.length)%lbList.length;lbShow()};
+document.addEventListener('keydown',e=>{if(!$('lb').classList.contains('on'))return;if(e.key==='Escape')lbClose();if(e.key==='ArrowRight')lbStep(1);if(e.key==='ArrowLeft')lbStep(-1)});
+const fig=f=>f[2]?`<figure><img src="${esc(f[2])}" alt="${esc(f[0])}" loading="lazy"><figcaption>${esc(f[0])}: ${esc(f[1])}</figcaption></figure>`:`<figure><div class="ph-img"><div><b>Placeholder for my project image</b>${esc(f[0])}</div></div><figcaption>${esc(f[1])}</figcaption></figure>`;
+const showProject=p=>{const i=PROJ.indexOf(p),prev=PROJ[(i+PROJ.length-1)%PROJ.length],next=PROJ[(i+1)%PROJ.length];
+ if(p.vis==='evtol')evMode='hybrid';
+ $('pbody').innerHTML=`<section class="pbanner${['wedge','evcad','fearl'].includes(p.vis)?' w':''}"><div class="vis" data-vis="${p.vis==='evcad'?'evBanner':p.vis==='fearl'?'feaBanner':p.vis==='wedge'?'wedgeBanner':p.vis}"></div><div class="shade"></div><span class="illus${REAL[p.vis]?' real':''}">${esc(p.vis==='wedge'?'From my tech report, Fig. 7':p.vis==='fearl'?'From my thesis, Fig. 6.4':REAL[p.vis]||ILL[p.vis])}</span>
+  <div class="in"><a class="btn sm" href="#projects">← All projects</a><p class="cx" style="margin:22px 0 12px">${esc(p.ctx)}</p><h1>${esc(p.title)}</h1><p class="lede" style="margin-top:16px">${esc(p.sum)}</p>${p.team?`<span class="team">${esc(p.team)}</span>`:''}
+  <div class="pk">${p.kf.map(k=>`<div><b>${esc(k[0])}</b><span>${esc(k[1])}</span></div>`).join('')}</div></div></section>
+  <section class="band ${p.bg==='bp'?'navy':p.bg}"><div class="wrap">
+  <div class="two reveal"><div><h2 style="font-size:clamp(26px,3vw,40px);margin-bottom:16px">Overview</h2>${p.over.map(o=>`<p class="lede">${esc(o)}</p>`).join('')}${p.id==='evtol'?'<a class="btn pri" style="margin-top:8px" href="https://rave.ohiolink.edu/etdc/view?acc_num=wright1781695301428908" target="_blank" rel="noopener">Read the thesis on OhioLINK ↗</a>':''}</div>
+  <div><h4 style="margin-top:0">My contribution</h4><ul class="mute" style="padding-left:18px;margin:0">${p.contrib.map(c=>`<li style="margin:6px 0">${esc(c)}</li>`).join('')}</ul><h4>Software and methods</h4><div class="tags">${p.tools.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div></div></div>
+  <section class="sec reveal"><h2>Engineering process</h2><div class="steps">${p.steps.map((s,k)=>`<div class="step"><i>Step ${k+1}</i><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div>`).join('')}</div></section>
+  ${p.id==='evtol'?evExtra(p):''}${p.t69?feaExtra(p):''}${p.t5?wedgeExtra(p):''}${p.studies?`<section class="sec"><h2>The five studies</h2><p class="mute">Every figure below is from the submitted reports. Click any figure to enlarge it.</p>${studiesHTML(p)}</section>`:''}
+  ${p.figs&&p.figs.length?`<section class="sec reveal"><h2>Project figures</h2><p class="mute">These spaces are for my real CAD models, simulation results and test photos.</p><div class="figs">${p.figs.map(fig).join('')}</div></section>`:''}
+  <div class="pn"><a class="btn sm" href="#${prev.id}">← ${esc(prev.title)}</a><a class="btn sm" href="#${next.id}">${esc(next.title)} →</a></div></div></section>`;
+ document.title=p.title+' | Rahul Rayal Bugga';document.body.classList.add('pv');window.scrollTo(0,0);onScroll();mount($('pbody'))};
+svgVis.evtolBanner=()=>`<div style="position:absolute;inset:0;background:radial-gradient(60% 60% at 60% 40%,rgba(61,123,255,.35),transparent 70%),#040a1c"></div><div style="position:absolute;inset:0 -6% 10% 18%">${craft('b','render')}</div>`;
+const route=()=>{const h=decodeURIComponent(location.hash.slice(1)),p=PROJ.find(x=>x.id===h);
+ if(p){showProject(p);return}
+ const was=document.body.classList.contains('pv');document.body.classList.remove('pv');document.title='Rahul Rayal Bugga';onScroll();
+ const el=h&&$(h);if(el){requestAnimationFrame(()=>el.scrollIntoView({behavior:was?'auto':'smooth'}))}else if(was)window.scrollTo(0,0)};
+addEventListener('hashchange',route);route();
+
+/* utilities: toast, copy, resume download, contact form */
+const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),2600)};
+const copy=async(txt,ok)=>{try{await navigator.clipboard.writeText(txt);toast(ok)}catch(e){toast('Copy failed. Select the text and copy it manually.')}};
+$('cpe').addEventListener('click',()=>copy('rahulroyal6299@gmail.com','Email address copied'));
+let dl=null;try{window.claude?.use?.('downloads')?.then(x=>{dl=x}).catch(()=>{})}catch(e){}
+document.querySelectorAll('.js-resume').forEach(a=>a.addEventListener('click',async ev=>{if(!dl)return;ev.preventDefault();
+ try{const b=await (await fetch('resume.pdf')).blob();await dl.save({filename:'Rahul_Rayal_Bugga_Resume.pdf',data:b});toast('Resume saved')}
+ catch(e){if(e&&e.code==='declined')return;toast('Download unavailable here. Opening the PDF instead.');window.open('resume.pdf','_blank')}}));
+let mailtxt='';
+$('cf').addEventListener('submit',ev=>{ev.preventDefault();const n=$('f-name').value.trim(),m=$('f-mail').value.trim(),c=$('f-co').value.trim(),t=$('f-msg').value.trim();
+ if(!n||!/^\S+@\S+\.\S+$/.test(m)||!t){$('ferr').textContent='Please add your name, a valid email and a message.';return}
+ $('ferr').textContent='';const subj=`Portfolio inquiry from ${n}${c?' ('+c+')':''}`;const body=`${t}\n\n${n}${c?'\n'+c:''}\n${m}`;
+ const href=`mailto:rahulroyal6299@gmail.com?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;mailtxt='Subject: '+subj+'\n\n'+body;
+ $('fmail').href=href;$('fout').classList.add('on');location.href=href});
+$('fcopy').addEventListener('click',()=>copy(mailtxt,'Message copied'));
+$('lbX').addEventListener('click',lbClose);$('lbP').addEventListener('click',()=>lbStep(-1));$('lbN').addEventListener('click',()=>lbStep(1));$('lb').addEventListener('click',e=>{if(e.target.id==='lb'||e.target.classList.contains('st'))lbClose()});
+}
+</script>
+</body>
+</html>

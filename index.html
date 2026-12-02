@@ -146,7 +146,7 @@ p{margin:0 0 12px}
 /* eVTOL feature case */
 .feat{padding:clamp(64px,9vw,140px) max(5vw,16px)}
 .feat-top{max-width:1340px;margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);align-items:end}
-.big36{font:900 clamp(96px,15vw,220px)/.82 Archivo,sans-serif;font-stretch:120%;letter-spacing:-.05em;background:linear-gradient(180deg,#fff 30%,#6f8fc7);-webkit-background-clip:text;background-clip:text;color:transparent}
+.big36{font:900 clamp(60px,8vw,112px)/.85 Archivo,sans-serif;font-stretch:120%;letter-spacing:-.05em;background:linear-gradient(180deg,#fff 30%,#6f8fc7);-webkit-background-clip:text;background-clip:text;color:transparent}
 .big36+p{margin:12px 0 0;font-size:17px;color:var(--silver);max-width:30ch}
 .feat-stage{max-width:1340px;margin:clamp(32px,5vw,56px) auto 0;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:20px;align-items:center}
 .feat-stage .case-vis .vis{aspect-ratio:16/10}
@@ -186,8 +186,10 @@ p{margin:0 0 12px}
 .pub .seal{justify-self:end;width:min(100%,220px);aspect-ratio:1;opacity:.9}
 /* contact */
 .contact{background:radial-gradient(900px 500px at 50% 0%,rgba(61,123,255,.35),transparent 70%),linear-gradient(180deg,#071433,#040914)}
-.c-head{max-width:900px}
-.c-head h2{font-size:clamp(34px,5vw,68px)}
+.c-head{max-width:760px}
+.c-head h2{font-size:clamp(26px,3vw,38px);line-height:1.15}
+.cbox{display:grid;gap:16px;align-content:start;align-self:start;padding:clamp(20px,3vw,32px);border:1px solid var(--line2);border-radius:22px;background:rgba(5,12,30,.55)}
+.cbox h3{font-size:clamp(20px,2vw,26px)}
 .cg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);margin-top:clamp(36px,5vw,56px)}
 .ci{display:grid;gap:0;border-top:1px solid var(--line2);align-content:start}
 .ci div{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:18px 0;border-bottom:1px solid var(--line2)}
@@ -481,17 +483,7 @@ td{color:var(--mute)}td:first-child{color:var(--ink)}
           <div><span><small>Location</small>United States</span></div>
           <div><span><small>Resume</small>PDF, 2 pages</span><a class="btn sm js-resume" href="resume.pdf" download="Rahul_Rayal_Bugga_Resume.pdf">Download</a></div>
         </div>
-        <form id="cf" class="reveal" novalidate>
-          <div class="f2">
-            <label for="f-name">Your name<input id="f-name" autocomplete="name" required></label>
-            <label for="f-mail">Your email<input id="f-mail" type="email" autocomplete="email" required></label>
-          </div>
-          <label for="f-co">Company or team<input id="f-co" autocomplete="organization"></label>
-          <label for="f-msg">Message<textarea id="f-msg" required></textarea></label>
-          <div class="ctas"><button class="btn pri" type="submit">Prepare email <span class="ar">→</span></button></div>
-          <p class="mute" id="ferr" style="margin:0;font-size:14px" aria-live="polite">Your message opens in your own email app, addressed to me.</p>
-          <div class="out" id="fout"><span>Your email is ready. If your email app did not open, copy the message and send it to rahulroyal6299@gmail.com.</span><div class="ctas"><a class="btn sm pri" id="fmail" href="mailto:rahulroyal6299@gmail.com">Open in email app</a><button class="btn sm" type="button" id="fcopy">Copy message</button></div></div>
-        </form>
+        <div class="cbox reveal"><h3>Let’s talk</h3><p class="mute" style="margin:0">The quickest way to reach me is email or LinkedIn.</p><div class="ctas"><a class="btn pri" href="mailto:rahulroyal6299@gmail.com?subject=Opportunity%20for%20Rahul%20Rayal%20Bugga">Email me <span class="ar">→</span></a><a class="btn" href="https://www.linkedin.com/in/rahul-rayal-bugga" target="_blank" rel="noopener">Message on LinkedIn</a></div></div>
       </div>
     </div>
   </section>
@@ -879,12 +871,12 @@ document.querySelectorAll('.js-resume').forEach(a=>a.addEventListener('click',as
  try{const b=await (await fetch('resume.pdf')).blob();await dl.save({filename:'Rahul_Rayal_Bugga_Resume.pdf',data:b});toast('Resume saved')}
  catch(e){if(e&&e.code==='declined')return;toast('Download unavailable here. Opening the PDF instead.');window.open('resume.pdf','_blank')}}));
 let mailtxt='';
-$('cf').addEventListener('submit',ev=>{ev.preventDefault();const n=$('f-name').value.trim(),m=$('f-mail').value.trim(),c=$('f-co').value.trim(),t=$('f-msg').value.trim();
+$('cf')&&$('cf').addEventListener('submit',ev=>{ev.preventDefault();const n=$('f-name').value.trim(),m=$('f-mail').value.trim(),c=$('f-co').value.trim(),t=$('f-msg').value.trim();
  if(!n||!/^\S+@\S+\.\S+$/.test(m)||!t){$('ferr').textContent='Please add your name, a valid email and a message.';return}
  $('ferr').textContent='';const subj=`Portfolio inquiry from ${n}${c?' ('+c+')':''}`;const body=`${t}\n\n${n}${c?'\n'+c:''}\n${m}`;
  const href=`mailto:rahulroyal6299@gmail.com?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;mailtxt='Subject: '+subj+'\n\n'+body;
  $('fmail').href=href;$('fout').classList.add('on');location.href=href});
-$('fcopy').addEventListener('click',()=>copy(mailtxt,'Message copied'));
+$('fcopy')&&$('fcopy').addEventListener('click',()=>copy(mailtxt,'Message copied'));
 $('lbX').addEventListener('click',lbClose);$('lbP').addEventListener('click',()=>lbStep(-1));$('lbN').addEventListener('click',()=>lbStep(1));$('lb').addEventListener('click',e=>{if(e.target.id==='lb'||e.target.classList.contains('st'))lbClose()});
 }
 </script>
